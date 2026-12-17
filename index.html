@@ -425,6 +425,7 @@ const CONFIG = {
 /* ================================================== */
 
 const DEMO = !/^https:\/\//.test(CONFIG.API_URL);
+const PREVIEW = DEMO && (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)); // vzorová data jen lokálně
 const $ = id => document.getElementById(id);
 const ICON_OK = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
 const ICON_ERR = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>';
@@ -441,11 +442,13 @@ async function apiGet(params) {
   return r.json();
 }
 async function apiPost(data) {
+  if (DEMO && !PREVIEW) return { ok: false, error: 'Sběr podpisů spustíme během několika dní. Zkuste to prosím později.' };
   if (DEMO) { await new Promise(r => setTimeout(r, 900)); return { ok: true, status: 'sent' }; }
   const r = await fetch(CONFIG.API_URL, { method: 'POST', body: JSON.stringify(data) }); // text/plain = bez CORS preflightu
   return r.json();
 }
 function demoGet(p) {
+  if (!PREVIEW) return p.action === 'confirm' ? { ok: false, error: 'Sběr podpisů zatím není spuštěný.' } : { ok: true, count: 0, hidden: 0, signatures: [] };
   if (p.action === 'confirm') return { ok: true, name: 'Jano' };
   const names = ['Jana Nováková', 'Petr Horák', 'Lucie Křenková', 'Tomáš Valenta', 'Eva Šimečková', 'Martin Pospíšil'];
   return { ok: true, count: 8, hidden: 2, signatures: names.map((n, i) => ({ name: n, role: 'Zakládající člen', date: (10 + i) + '. 12. 2026' })) };
@@ -603,7 +606,7 @@ async function handleConfirm() {
 
 /* ---------- START ---------- */
 renderRoles();
-if (DEMO) $('demoFlag').hidden = false;
+if (PREVIEW) $('demoFlag').hidden = false;
 handleConfirm().then(done => { if (!done) loadList(); });
 setInterval(() => { if (!document.hidden) loadList(); }, CONFIG.REFRESH_MS);
 </script>
