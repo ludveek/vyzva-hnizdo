@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podpisová listina – výzva členů spolku Hnízdo Beskydy</title>
+<link rel="icon" href="https://hnizdobeskydy.cz/wp-content/uploads/2026/08/logo-hnizdo-beskydy.png">
+<link href="https://fonts.googleapis.com/css2?family=Sen:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  @page{size:A4;margin:14mm 14mm 16mm}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e6f0ee;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#222;font-size:11pt;line-height:1.45}
+  .bar{position:sticky;top:0;background:#106668;color:#fff;padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:15px}
+  .bar button{font-family:"Sen",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border:0;background:#fff;color:#106668;padding:11px 20px;cursor:pointer}
+  .sheet{background:#fff;width:210mm;max-width:100%;margin:24px auto;padding:14mm;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+  h1{font-family:"Sen",sans-serif;font-size:17pt;color:#192c27;margin:0 0 2px}
+  .addr{color:#148282;font-weight:700;margin:0 0 10px}
+  .head{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+  .head img{width:54px;height:54px}
+  ol{margin:6px 0 8px;padding-left:20px}
+  li{margin-bottom:4px}
+  .box{border:1.5px solid #192c27;padding:8px 12px;margin:10px 0}
+  .small{font-size:9pt;color:#444}
+  table{width:100%;border-collapse:collapse;margin-top:8px}
+  th,td{border:1px solid #555;padding:0 6px;text-align:left;font-size:10pt}
+  th{background:#e9efe6;padding:6px;font-size:9pt}
+  td{height:10mm}
+  td.n{width:9mm;text-align:center;color:#666}
+  thead{display:table-header-group}
+  tr{page-break-inside:avoid}
+  @media print{
+    body{background:#fff}
+    .bar{display:none}
+    .sheet{box-shadow:none;margin:0;padding:0;width:auto}
+  }
+</style>
+</head>
+<body>
+<div class="bar">
+  <span>Vytiskněte listinu, podepište ji a předejte organizátorům výzvy.</span>
+  <button onclick="window.print()">Vytisknout / uložit PDF</button>
+</div>
+
+<div class="sheet">
+  <div class="head">
+    <img src="https://hnizdobeskydy.cz/wp-content/uploads/2026/08/logo-hnizdo-beskydy.png" alt="">
+    <div>
+      <h1>Podpisová listina k výzvě ke změně stanov a obnovení spolurozhodování členů</h1>
+      <p class="addr">Výkonnému výboru spolku Hnízdo Beskydy z.s.</p>
+    </div>
+  </div>
+
+  <p>My, níže podepsaní zakládající a stávající členové spolku Hnízdo Beskydy z.s., podporujeme společnou výzvu výkonnému výboru k jednání a změně stanov. Výzvou žádáme zejména:</p>
+  <ol>
+    <li><b>Obnovit rozhodování členské schůze</b> jako nejvyššího orgánu spolku s možností volit a odvolávat členy výkonného výboru.</li>
+    <li><b>Zavést pravidelné volby</b> – funkční období výboru nejvýše čtyři roky a volby po schválení nových stanov.</li>
+    <li><b>Zpřehlednit hospodaření a rozhodování</b> – přístup členů k informacím o financích, důležitých rozhodnutích a vyřizování jejich návrhů.</li>
+    <li><b>Předcházet střetu zájmů</b> – neslučitelnost členství ve výkonném výboru se zaměstnáním ve škole a s postavením osoby blízké zaměstnancům školy; jasné určení, kdo nezávisle posoudí podněty týkající se vedení.</li>
+    <li><b>Zahájit společné jednání</b> se zástupci výboru o konkrétním postupu změn.</li>
+  </ol>
+  <div class="box small">
+    Podpis se vztahuje k úplnému znění výzvy, které je k dispozici na webu výzvy. Podpisem souhlasím se zpracováním uvedených údajů pro účely této výzvy a s jejich předáním výkonnému výboru spolku. Údaje nebudou zveřejněny na webu. Kontakt na organizátory: ludveek@gmail.com.
+  </div>
+
+  <table>
+    <thead>
+      <tr><th style="width:9mm">Č.</th><th>Jméno a příjmení</th><th style="width:34mm">Členství<br>(zakládající / stávající)</th><th style="width:24mm">Datum</th><th style="width:40mm">Podpis</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="small" style="margin-top:10px">Vyplněnou listinu předejte organizátorům výzvy. Ručně podepsané listiny budou připojeny k online podpisům a předány výkonnému výboru spolu s výzvou.</p>
+</div>
+
+<script>
+  const tb = document.getElementById('rows');
+  for (let i = 1; i <= 30; i++) tb.insertAdjacentHTML('beforeend', `<tr><td class="n">${i}</td><td></td><td></td><td></td><td></td></tr>`);
+</script>
+</body>
+</html>
