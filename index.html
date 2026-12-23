@@ -7,7 +7,11 @@
 <meta name="description" content="Iniciativa členů spolku Hnízdo Beskydy a rodičů za jasná pravidla rozhodování. Jak je Hnízdo uspořádané, pět zásad změny, podpis a možnost anonymně sdílet zkušenost.">
 <meta property="og:title" content="Záleží nám na Hnízdě">
 <meta property="og:description" content="Chceme mít společně hlas v budoucnosti Hnízda. Podpořte iniciativu členů spolku a rodičů.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23106668'/%3E%3Cpath d='M6 19c4-7 16-7 20 0-4 5-16 5-20 0z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:image" content="https://ludveek.github.io/vyzva-hnizdo/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -343,6 +347,14 @@
     a.tn-cta,a.tn-cta2{white-space:normal;line-height:1.2;padding:11px 8px;font-size:14px;min-height:46px;display:flex;align-items:center;justify-content:center;margin:0}
     .tn-brand b{font-size:21px;line-height:1.2}
   }
+  /* symbol iniciativy */
+  .tn-brand{flex-direction:row;align-items:center;gap:12px}
+  .tn-brand img{display:block;width:46px;height:46px;flex:none}
+  .hero-side{display:flex;flex-direction:column;align-items:center;gap:22px}
+  .hero-logo{width:min(250px,100%);height:auto;display:block}
+  .hero-side .counter-card{width:100%}
+  @media (max-width:900px){.hero-logo{width:150px;margin-top:6px}}
+  @media (max-width:560px){.tn-brand img{width:38px;height:38px}.tn-brand b{font-size:19px}}
 </style>
 </head>
 <body>
@@ -351,7 +363,7 @@
 
 <nav class="topnav" aria-label="Hlavní navigace">
   <div class="wrap">
-    <a href="#uvod" class="tn-brand"><b>Záleží nám na Hnízdě</b></a>
+    <a href="#uvod" class="tn-brand"><img src="assets/logo-96.png" alt="" width="46" height="46"><b>Záleží nám na Hnízdě</b></a>
     <ul>
       <li><a class="tn" href="#organizace">Jak to funguje</a></li>
       <li><a class="tn" href="#zasady">Co navrhujeme</a></li>
@@ -378,12 +390,15 @@
           <a href="#pribeh" class="btn btn-ghost">Sdílet svou zkušenost</a>
         </div>
       </div>
+      <div class="hero-side">
+      <img class="hero-logo" src="assets/logo-512.png" alt="Symbol iniciativy: dvě ptačí rodiče s mláďaty v hnízdě v otevřené dlani" width="512" height="512">
       <aside class="counter-card" aria-live="polite">
         <div class="counter-num" id="counterNum">–</div>
         <div class="counter-label" id="counterLabel">ověřených podpisů</div>
         <ul class="chips" id="roleChips"></ul>
         <p class="counter-sub">Podpisy jsou ověřené e-mailem. <a href="#listina">Zobrazit listinu</a></p>
       </aside>
+      </div>
     </div>
   </div>
 </header>
