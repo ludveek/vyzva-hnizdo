@@ -10,10 +10,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23106668'/%3E%3Cpath d='M6 19c4-7 16-7 20 0-4 5-16 5-20 0z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sen:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--teal:#009999;--teal-2:#148282;--teal-3:#106668;--ink:#434f58;--dark:#192c27;--mist:#e6f0ee;--mist-2:#f2f7f6;--paper:#fbfcfc;--white:#fff;--err:#b3261e;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--head:"Sen",var(--sans);--wrap:1080px}
+  :root{--teal:#0e6b61;--teal-2:#0b554d;--teal-3:#0e6b61;--accent:#b4623a;--line:rgba(34,24,18,.14);--ink:#3a2f28;--dark:#221812;--mist:#e8efed;--mist-2:#f6f9f8;--paper:#fff;--white:#fff;--err:#b3261e;
+    --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--head:Manrope,var(--sans);--wrap:1080px}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
@@ -233,6 +233,67 @@
     .tn-brand{display:none}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+  /* ===== vzhled sjednocený s webem iniciativy (světlé pozadí, zaoblené prvky) ===== */
+  .btn{border-radius:999px;text-transform:none;letter-spacing:0;font-size:16px;font-weight:700;padding:14px 28px;min-height:48px}
+  .btn-ghost{background:#fff;color:var(--dark);border:1px solid var(--line)}
+  .btn-ghost:hover{background:var(--mist-2)}
+  .btn-outline{border:1px solid var(--teal)}
+  .more-btn{border-radius:999px;text-transform:none;letter-spacing:0;font-size:14px;padding:9px 18px}
+  .eyebrow,.tl-when{color:var(--accent);font-weight:700}
+  .alt{background:var(--mist-2);border-color:var(--line)}
+  /* navigace */
+  .topnav{background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+  .tn-brand{color:var(--dark)}
+  a.tn{color:var(--ink);text-transform:none;letter-spacing:0;font-size:14.5px;font-weight:600;border-radius:999px}
+  a.tn:hover{color:var(--teal);background:var(--mist-2)}
+  a.tn-cta{background:var(--teal);color:#fff;padding:8px 18px}
+  a.tn-cta:hover{background:var(--teal-2);color:#fff}
+  /* úvod */
+  .hero{background:linear-gradient(180deg,#eef5f3 0%,#fff 100%);color:var(--ink)}
+  .hero::before{display:none}
+  .hero-grid{padding:64px 0 56px}
+  .hero h1{color:var(--dark);font-weight:800;letter-spacing:-.01em}
+  .hero .tag{color:var(--accent)}
+  .hero p{color:var(--ink)}
+  .counter-card{border:1px solid var(--line);border-top:1px solid var(--line);border-radius:27px;box-shadow:0 1px 2px rgba(34,24,18,.06),0 18px 44px rgba(34,24,18,.08)}
+  /* karty, boxy, tabulky */
+  .notice{border-radius:18px;border:1px solid var(--line);border-left:4px solid var(--teal)}
+  .node{border:1px solid var(--line);border-radius:22px}
+  .node.hot{border-color:var(--teal)}
+  table.who{border:1px solid var(--line);border-radius:22px;border-collapse:separate;border-spacing:0;overflow:hidden}
+  table.who th,table.who td{border-bottom:1px solid var(--line)}
+  table.who tr:last-child td{border-bottom:0}
+  .box,.vcard,.qcard,.story-card,.rules{border:1px solid var(--line);border-top:1px solid var(--line);border-radius:22px;box-shadow:0 1px 2px rgba(34,24,18,.06)}
+  .rules{border-left:1px solid var(--line)}
+  .roadmap li::before{border-radius:50%}
+  .roadmap li:not(:last-child)::after{background:var(--line)}
+  .meeting{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:27px;box-shadow:0 1px 2px rgba(34,24,18,.06)}
+  .meeting h3{color:var(--dark)}
+  .meeting .when{color:var(--accent)}
+  .tl-item.now{border:1px solid var(--line);border-radius:22px}
+  .timeline::before{background:var(--line)}
+  /* podpis – světlá sekce */
+  .sign-sec{background:var(--mist-2);color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sign-sec h2{color:var(--dark)}
+  .sign-sec .eyebrow{color:var(--accent)}
+  .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:16px}
+  .form-card{border:1px solid var(--line);border-top:1px solid var(--line);border-radius:27px;box-shadow:0 1px 2px rgba(34,24,18,.06),0 18px 44px rgba(34,24,18,.07)}
+  .form-error{border-radius:14px}
+  .field input[type=text],.field input[type=email],.field textarea,.field select{border:1px solid var(--line);border-radius:14px;background:#fff}
+  .field input:focus,.field textarea:focus,.field select:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,107,97,.15)}
+  .check{border:1px solid var(--line);border-radius:16px}
+  .check:hover{border-color:var(--teal)}
+  .check.is-checked{border-color:var(--teal);background:var(--mist-2)}
+  /* seznam podpisů */
+  .sheet{border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 1px 2px rgba(34,24,18,.06)}
+  .sheet-row{border-bottom:1px solid var(--line)}
+  .sheet-foot{border-top:1px solid var(--line)}
+  /* patička */
+  details,.disclaimer{border:1px solid var(--line);border-radius:18px}
+  footer{border-top:1px solid var(--line)}
+  .confirm-bar{border:1px solid var(--line);border-top:1px solid var(--line);border-radius:22px}
+  .chips li{background:#fff;border:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -276,7 +337,6 @@
       </aside>
     </div>
   </div>
-  <svg class="hills" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C180 14 300 24 420 40 C560 62 640 12 780 16 C920 20 1000 56 1140 46 C1260 38 1340 14 1440 24 L1440 80 L0 80Z" fill="#148282" opacity=".5"/><path d="M0 64 C160 44 280 60 420 56 C580 52 700 34 860 40 C1020 48 1120 68 1260 60 C1340 56 1400 50 1440 52 L1440 80 L0 80Z" fill="#fbfcfc"/></svg>
 </header>
 
 <main>
