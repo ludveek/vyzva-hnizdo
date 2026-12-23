@@ -3,25 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Záleží nám na Hnízdě – výzva členů spolku Hnízdo Beskydy</title>
-<meta name="description" content="Společná výzva zakládajících členů spolku Hnízdo Beskydy výkonnému výboru ke změně stanov, otevřenému hospodaření a jasným pravidlům rozhodování.">
+<title>Záleží nám na Hnízdě – iniciativa členů spolku a rodičů</title>
+<meta name="description" content="Iniciativa členů spolku Hnízdo Beskydy a rodičů za jasná pravidla rozhodování. Jak je Hnízdo uspořádané, pět zásad změny, podpis a možnost anonymně sdílet zkušenost.">
 <meta property="og:title" content="Záleží nám na Hnízdě">
-<meta property="og:description" content="Chceme mít hlas v jeho budoucnosti. Připojte svůj podpis k výzvě členů spolku Hnízdo Beskydy.">
-<meta property="og:image" content="https://hnizdobeskydy.cz/wp-content/uploads/2026/08/logo-hnizdo-beskydy.png">
-<link rel="icon" href="https://hnizdobeskydy.cz/wp-content/uploads/2026/08/logo-hnizdo-beskydy.png">
+<meta property="og:description" content="Chceme mít společně hlas v budoucnosti Hnízda. Podpořte iniciativu členů spolku a rodičů.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23106668'/%3E%3Cpath d='M6 19c4-7 16-7 20 0-4 5-16 5-20 0z' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sen:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --teal:#009999; --teal-2:#148282; --teal-3:#106668;
-    --ink:#434f58; --dark:#192c27;
-    --mist:#e6f0ee; --mist-2:#f2f7f6; --paper:#fbfcfc; --white:#fff;
-    --err:#b3261e;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    --head:"Sen",var(--sans);
-    --wrap:1080px;
-  }
+  :root{--teal:#009999;--teal-2:#148282;--teal-3:#106668;--ink:#434f58;--dark:#192c27;--mist:#e6f0ee;--mist-2:#f2f7f6;--paper:#fbfcfc;--white:#fff;--err:#b3261e;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--head:"Sen",var(--sans);--wrap:1080px}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
@@ -29,88 +21,116 @@
   a{color:var(--teal-2)}
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
   .eyebrow{font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;padding:17px 30px;background:var(--teal);color:#fff;transition:background .2s,transform .2s}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;padding:17px 30px;background:var(--teal);color:#fff;transition:background .2s}
   .btn:hover{background:var(--teal-2)}
-  .btn:active{transform:translateY(1px)}
   .btn[disabled]{opacity:.6;cursor:progress}
   .btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.8)}
   .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-outline{background:transparent;color:var(--teal-2);border:1.5px solid var(--teal)}
+  .btn-outline:hover{background:var(--teal);color:#fff}
+  section{padding:80px 0}
+  section[id],header[id]{scroll-margin-top:66px}
+  .alt{background:var(--mist-2);border-top:1px solid var(--mist);border-bottom:1px solid var(--mist)}
+  .sec-head{max-width:760px;margin-bottom:38px}
+  .sec-head h2{font-size:clamp(28px,3.8vw,42px);margin:10px 0 16px}
+  .sec-head p{font-size:18px;margin:0 0 12px}
+  .center{text-align:center;margin-left:auto;margin-right:auto}
 
-  /* ---------- HERO ---------- */
+  /* nav */
+  .topnav{position:sticky;top:0;z-index:40;background:rgba(16,102,104,.97);backdrop-filter:blur(6px)}
+  .topnav .wrap{display:flex;align-items:center;gap:18px;height:60px}
+  .tn-brand{color:#fff;text-decoration:none;font-family:var(--head);font-weight:700;font-size:15px;white-space:nowrap}
+  .topnav ul{list-style:none;margin:0 0 0 auto;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  .topnav ul::-webkit-scrollbar{display:none}
+  a.tn{display:block;color:rgba(255,255,255,.85);text-decoration:none;font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;white-space:nowrap}
+  a.tn:hover{color:#fff}
+  a.tn-cta{background:#fff;color:var(--teal-3);margin-left:6px}
+  a.tn-cta:hover{background:var(--mist);color:var(--teal-3)}
+
+  /* hero */
   .hero{position:relative;background:var(--teal-3);color:#fff;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0;opacity:.13;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' viewBox='0 0 240 120'%3E%3Cpath d='M0 60 Q30 20 60 60 T120 60 T180 60 T240 60' fill='none' stroke='white' stroke-width='1.2'/%3E%3Cpath d='M0 90 Q30 50 60 90 T120 90 T180 90 T240 90' fill='none' stroke='white' stroke-width='.8'/%3E%3Cpath d='M0 30 Q30 -10 60 30 T120 30 T180 30 T240 30' fill='none' stroke='white' stroke-width='.8'/%3E%3C/svg%3E");}
-  .hero-inner{position:relative;padding-top:34px}
-  .brand{display:flex;align-items:center;gap:14px;font-family:var(--head);font-weight:700;font-size:15px;color:rgba(255,255,255,.9)}
-  .brand img{width:58px;height:58px;border-radius:50%;background:#fff;padding:3px}
-  .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;padding:56px 0 120px}
-  .hero h1{color:#fff;font-size:clamp(40px,6.2vw,72px);font-weight:800;letter-spacing:-.01em}
-  .hero .lead{font-size:clamp(19px,2.2vw,23px);color:rgba(255,255,255,.88);margin:20px 0 34px;max-width:30ch}
-  .hero .eyebrow{color:#9fe3dc;margin-bottom:16px;display:block}
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
-  .counter-card{background:rgba(255,255,255,.97);color:var(--ink);padding:34px 32px;border-top:5px solid var(--teal);box-shadow:0 24px 60px rgba(10,40,40,.28)}
-  .counter-num{font-family:var(--head);font-weight:800;font-size:clamp(64px,9vw,96px);line-height:1;color:var(--dark);font-variant-numeric:tabular-nums}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' viewBox='0 0 240 120'%3E%3Cpath d='M0 60 Q30 20 60 60 T120 60 T180 60 T240 60' fill='none' stroke='white' stroke-width='1.2'/%3E%3Cpath d='M0 90 Q30 50 60 90 T120 90 T180 90 T240 90' fill='none' stroke='white' stroke-width='.8'/%3E%3C/svg%3E")}
+  .hero-inner{position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;padding:60px 0 36px}
+  .hero h1{color:#fff;font-size:clamp(40px,6.2vw,72px);font-weight:800}
+  .hero .tag{display:block;color:#9fe3dc;margin-bottom:16px}
+  .hero p{font-size:clamp(17px,1.9vw,19px);color:rgba(255,255,255,.88);margin:0 0 14px;max-width:56ch}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+  .counter-card{background:rgba(255,255,255,.97);color:var(--ink);padding:30px 30px 24px;border-top:5px solid var(--teal);box-shadow:0 24px 60px rgba(10,40,40,.28)}
+  .counter-num{font-family:var(--head);font-weight:800;font-size:clamp(64px,9vw,92px);line-height:1;color:var(--dark);font-variant-numeric:tabular-nums}
   .counter-label{font-family:var(--head);font-weight:700;color:var(--teal-2);font-size:18px;margin-top:6px}
-  .counter-sub{font-size:14.5px;margin:14px 0 0;color:var(--ink)}
-  .counter-sub a{font-weight:600}
-  .hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px;display:block}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+  .chips li{background:var(--mist);color:var(--dark);font-size:14px;padding:4px 11px;border-radius:99px}
+  .chips b{font-family:var(--head)}
+  .hero .counter-card .counter-sub{font-size:14px;margin:14px 0 0;color:var(--ink)}
+  .hills{display:block;width:100%;height:80px;position:relative;margin-top:20px}
+  .notice{background:#fff;border-left:4px solid var(--teal);padding:14px 18px;font-size:15px;margin-bottom:0}
 
-  /* ---------- SEKCE ---------- */
-  section{padding:84px 0}
-  .intro{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start}
-  .intro h2{font-size:clamp(28px,3.6vw,40px);margin-top:10px}
-  .intro p{margin:0 0 16px;font-size:18px}
+  /* organizace */
+  .chain{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;margin:6px 0 10px}
+  .node{background:var(--white);border:1.5px solid #cfe2de;padding:16px 14px;text-align:center;font-size:15px}
+  .node b{display:block;font-family:var(--head);color:var(--dark);font-size:17px;margin-bottom:4px}
+  .node.hot{border-color:var(--teal);background:var(--mist-2)}
+  .arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12.5px;color:var(--teal-2);font-weight:600;text-align:center;min-width:74px}
+  .arrow i{font-style:normal;font-size:24px;line-height:1}
+  .arrow.no{color:var(--err)}
+  .chain-note{font-size:15.5px;margin:12px 0 0}
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+  table.who{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--mist);font-size:15.5px}
+  table.who th,table.who td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--mist);vertical-align:top}
+  table.who th{background:var(--mist-2);font-family:var(--head);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-2)}
+  table.who td small{display:block;color:#7a888d;font-size:12.5px}
+  .box{background:var(--white);border:1px solid var(--mist);border-top:4px solid var(--teal);padding:22px 24px}
+  .box h3{font-size:20px;margin-bottom:10px}
+  .box ul{margin:0;padding-left:20px}
+  .box li{margin-bottom:6px;font-size:16px}
+  .src{font-size:13.5px;color:#6b7a80;margin-top:14px}
 
-  /* ---------- RÁMEČEK VÝZVY ---------- */
-  .appeal-sec{background:var(--mist-2);border-top:1px solid var(--mist);border-bottom:1px solid var(--mist)}
-  .appeal{position:relative;max-width:820px;margin:0 auto;background:var(--white);border:1px solid #cfe2de;outline:1px solid #cfe2de;outline-offset:7px;padding:54px clamp(22px,6vw,64px) 44px;box-shadow:0 18px 50px rgba(25,44,39,.08)}
-  .appeal-tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-family:var(--head);font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;padding:6px 16px;white-space:nowrap}
-  .appeal h2{text-align:center;font-size:clamp(24px,3vw,32px)}
-  .appeal .addr{text-align:center;color:var(--teal-2);font-family:var(--head);font-weight:700;margin:10px 0 30px;font-size:15px}
-  .appeal-preamble{margin:0 0 30px}
-  .demands{list-style:none;margin:0;padding:0;counter-reset:d}
-  .demands li{counter-increment:d;position:relative;padding:18px 0 18px 64px;border-top:1px solid var(--mist)}
-  .demands li:last-child{border-bottom:1px solid var(--mist)}
-  .demands li::before{content:counter(d);position:absolute;left:0;top:16px;width:42px;height:42px;display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:19px;color:var(--teal);border:2px solid var(--teal);border-radius:50%}
-  .demands strong{display:block;font-family:var(--head);color:var(--dark);font-size:18.5px;margin-bottom:3px}
-  .appeal-foot{margin:28px 0 0;font-size:14.5px;text-align:center;color:var(--ink)}
-  .appeal-foot b{color:var(--dark)}
+  /* zasady */
+  .vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .vcard{background:var(--white);border:1px solid var(--mist);padding:24px 26px 14px}
+  .vcard.wide{grid-column:span 2}
+  .vcard h3{font-size:20px;margin-bottom:10px;display:flex;gap:12px;align-items:center}
+  .vcard h3 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:17px}
+  .vcard p{margin:0 0 10px;font-size:16px}
 
-  /* ---------- POSTUP ---------- */
-  .steps-head{text-align:center;margin-bottom:44px}
-  .steps-head h2{font-size:clamp(26px,3.4vw,36px);margin-top:10px}
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
-  .steps::before{content:"";position:absolute;top:34px;left:16%;right:16%;border-top:2px dashed #9fd6cf}
-  .step{position:relative;text-align:center;padding:0 10px}
-  .step-ico{width:68px;height:68px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;margin:0 auto 18px;box-shadow:0 0 0 8px var(--paper)}
-  .step-ico svg{width:30px;height:30px}
-  .step h3{font-size:19px;margin-bottom:8px}
-  .step p{margin:0;font-size:15.5px}
+  /* postup */
+  .roadmap{list-style:none;margin:0 auto;padding:0;max-width:820px;counter-reset:r}
+  .roadmap li{counter-increment:r;display:grid;grid-template-columns:56px 1fr;gap:0 18px;padding:0 0 26px;position:relative}
+  .roadmap li::before{content:counter(r);grid-row:span 2;width:48px;height:48px;display:grid;place-items:center;background:var(--teal);color:#fff;font-family:var(--head);font-weight:800;font-size:20px}
+  .roadmap li:not(:last-child)::after{content:"";position:absolute;left:23px;top:52px;bottom:4px;width:2px;background:#bfe0db}
+  .roadmap h3{font-size:19px;margin:10px 0 6px}
+  .roadmap p{margin:0 0 6px;font-size:16px}
+  .meeting{max-width:820px;margin:0 auto 34px;background:var(--dark);color:#d9e6e3;padding:26px 30px}
+  .meeting h3{color:#fff;font-size:22px;margin-bottom:8px}
+  .meeting p{margin:0 0 8px;font-size:16px}
+  .meeting .when{font-family:var(--head);font-weight:800;font-size:clamp(20px,3vw,26px);color:#9fe3dc;margin:4px 0 10px}
 
-  /* ---------- FORMULÁŘ ---------- */
+  /* podpis */
   .sign-sec{background:var(--dark);color:#d9e6e3}
   .sign-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
   .sign-sec h2{color:#fff;font-size:clamp(30px,4vw,44px);margin:10px 0 18px}
   .sign-sec .eyebrow{color:#7fd4cb}
   .sign-side p{margin:0 0 16px}
-  .note{display:flex;gap:12px;background:rgba(255,255,255,.06);border-left:3px solid var(--teal);padding:14px 16px;font-size:15px;margin-top:22px}
-  .note svg{flex:none;width:22px;height:22px;color:#7fd4cb;margin-top:2px}
+  .note{background:rgba(255,255,255,.06);border-left:3px solid var(--teal);padding:14px 16px;font-size:15px;margin-top:20px}
+  .paper{margin-top:22px;background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.35);padding:18px}
+  .paper h3{color:#fff;font-size:18px;margin-bottom:6px}
+  .paper p{margin:0 0 14px;font-size:15px}
+  .paper .btn{padding:13px 20px;font-size:14px}
   .form-card{background:var(--white);color:var(--ink);padding:clamp(24px,4vw,40px);border-top:5px solid var(--teal)}
   .field{margin-bottom:20px}
-  .field label{display:block;font-weight:600;font-size:15px;color:var(--dark);margin-bottom:7px}
-  .field .req{color:var(--teal)}
-  .field input[type=text],.field input[type=email]{width:100%;font:inherit;font-size:17px;padding:14px 15px;border:1.5px solid #cfe2de;background:var(--mist-2);color:var(--dark);border-radius:0;transition:border-color .2s,background .2s}
-  .field input:focus{outline:none;border-color:var(--teal);background:#fff}
+  .field>label{display:block;font-weight:600;font-size:15px;color:var(--dark);margin-bottom:7px}
+  .req{color:var(--teal)}
+  .field input[type=text],.field input[type=email],.field textarea,.field select{width:100%;font:inherit;font-size:17px;padding:14px 15px;border:1.5px solid #cfe2de;background:var(--mist-2);color:var(--dark);border-radius:0}
+  .field textarea{min-height:200px;resize:vertical;line-height:1.5}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--teal);background:#fff}
   .hint{font-size:13.5px;color:#6b7a80;margin-top:6px}
-  .check{display:flex;gap:13px;align-items:flex-start;padding:14px 16px;border:1.5px solid var(--mist);margin-bottom:12px;cursor:pointer;font-size:15px;line-height:1.5;transition:border-color .2s,background .2s}
+  .check{display:flex;gap:13px;align-items:flex-start;padding:13px 16px;border:1.5px solid var(--mist);margin-bottom:10px;cursor:pointer;font-size:15px;line-height:1.5}
   .check:hover{border-color:#b6dbd5}
-  .check input{appearance:none;flex:none;width:22px;height:22px;margin:1px 0 0;border:2px solid #9fbfba;background:#fff;cursor:pointer;display:grid;place-items:center}
-  .check input:checked{background:var(--teal);border-color:var(--teal)}
-  .check input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
-  .check input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .check input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--teal);cursor:pointer}
   .check.is-checked{border-color:var(--teal);background:var(--mist-2)}
   .check small{display:block;color:#6b7a80;font-size:13px;margin-top:2px}
-  .check.required-check{border-color:#cfe2de}
+  .check.off{opacity:.5;pointer-events:none}
   .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
   .form-error{display:none;background:#fdecea;color:var(--err);padding:12px 14px;font-size:15px;margin:4px 0 16px;border-left:3px solid var(--err)}
   .form-error.show{display:block}
@@ -121,22 +141,20 @@
   .gdpr-link{font-size:13.5px;text-align:center;margin:14px 0 0;color:#6b7a80}
   .success{display:none;text-align:center;padding:16px 4px}
   .success.show{display:block}
-  .success-ico{width:74px;height:74px;border-radius:50%;background:var(--mist);color:var(--teal);display:grid;place-items:center;margin:0 auto 18px}
-  .success-ico svg{width:36px;height:36px}
   .success h3{font-size:25px;margin-bottom:10px}
   .success p{margin:0 0 12px}
   .success .mail{font-weight:700;color:var(--dark);word-break:break-all}
   .linkbtn{background:none;border:0;color:var(--teal-2);font:inherit;font-size:14.5px;text-decoration:underline;cursor:pointer;padding:4px}
 
-  /* ---------- PODPISOVÁ LISTINA ---------- */
+  /* listina */
   .list-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
   .list-head h2{font-size:clamp(28px,3.6vw,40px);margin-top:10px}
   .list-count{font-family:var(--head);font-weight:700;color:var(--teal-2);font-size:18px}
   .sheet{background:var(--white);border:1px solid var(--mist);box-shadow:0 10px 34px rgba(25,44,39,.06)}
-  .sheet-row{display:grid;grid-template-columns:64px 1fr 190px 130px;gap:12px;align-items:center;padding:14px 22px;border-bottom:1px solid var(--mist)}
+  .sheet-row{display:grid;grid-template-columns:64px 1fr 210px 130px;gap:12px;align-items:center;padding:13px 22px;border-bottom:1px solid var(--mist)}
   .sheet-row:last-child{border-bottom:0}
   .sheet-row.head{background:var(--mist-2);font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-2)}
-  .sheet-row .n{font-family:var(--head);font-weight:700;color:#9aabaf;font-variant-numeric:tabular-nums}
+  .sheet-row .n{font-family:var(--head);font-weight:700;color:#9aabaf}
   .sheet-row .nm{font-weight:600;color:var(--dark)}
   .sheet-row .rl,.sheet-row .dt{font-size:15px}
   .sheet-row.new{animation:flash 2.4s ease}
@@ -148,205 +166,293 @@
   .skeleton{height:16px;background:linear-gradient(90deg,var(--mist) 25%,var(--mist-2) 50%,var(--mist) 75%);background-size:200% 100%;animation:sk 1.4s infinite}
   @keyframes sk{to{background-position:-200% 0}}
 
-  /* ---------- PATIČKA ---------- */
-  footer{background:var(--white);border-top:1px solid var(--mist);padding:48px 0 40px;font-size:15px}
-  details{border:1px solid var(--mist);background:var(--mist-2);padding:0 22px;margin-bottom:26px}
-  summary{cursor:pointer;font-family:var(--head);font-weight:700;color:var(--dark);padding:18px 0;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  /* pribehy */
+  .story-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+  .story-side h2{font-size:clamp(28px,3.8vw,40px);margin:10px 0 16px}
+  .story-side p{margin:0 0 14px}
+  .rules{background:var(--white);border:1px solid var(--mist);border-left:4px solid var(--teal);padding:16px 20px;font-size:15.5px}
+  .rules ul{margin:6px 0 0;padding-left:20px}
+  .rules li{margin-bottom:4px}
+  .counter-chars{font-size:13px;color:#6b7a80;text-align:right;margin-top:4px}
+
+  .story-card{background:var(--white);border:1px solid var(--mist);border-top:4px solid var(--teal);padding:22px 24px}
+  .story-card p{margin:0 0 10px;font-size:16px;white-space:pre-line}
+  .story-card .by{font-size:13.5px;color:#6b7a80;font-family:var(--head);font-weight:700}
+  /* historie */
+  .timeline{position:relative;max-width:820px;margin:0 auto;padding-left:34px}
+  .timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:#bfe0db}
+  .tl-item{position:relative;padding:0 0 32px}
+  .tl-item::before{content:"";position:absolute;left:-31px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--teal)}
+  .tl-item.now{background:var(--white);border:1px solid var(--mist);padding:22px 24px 10px;margin-left:-6px}
+  .tl-item.now::before{background:var(--teal);left:-25px;top:27px}
+  .tl-when{font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+  .tl-item h3{font-size:21px;margin:4px 0 10px}
+  .tl-item p{margin:0 0 12px}
+  .qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .qcard{background:var(--white);border:1px solid var(--mist);border-top:4px solid var(--teal);padding:24px}
+  .qcard h3{font-size:19px;margin-bottom:10px}
+  .qcard p{margin:0 0 10px;font-size:16px}
+
+  /* footer */
+  footer{background:var(--white);border-top:1px solid var(--mist);padding:46px 0 38px;font-size:15px}
+  details{border:1px solid var(--mist);background:var(--mist-2);padding:0 22px;margin-bottom:22px}
+  summary{cursor:pointer;font-family:var(--head);font-weight:700;color:var(--dark);padding:18px 0;font-size:17px;list-style:none;display:flex;justify-content:space-between}
   summary::-webkit-details-marker{display:none}
   summary::after{content:"+";font-size:24px;color:var(--teal);line-height:1}
   details[open] summary::after{content:"–"}
-  details .gd{padding:0 0 18px;font-size:15px}
-  details .gd p{margin:0 0 10px}
+  details .gd{padding:0 0 18px}
   details .gd dl{display:grid;grid-template-columns:200px 1fr;gap:8px 18px;margin:0 0 12px}
   details .gd dt{font-weight:700;color:var(--dark)}
   details .gd dd{margin:0}
   .foot-line{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#6b7a80;font-size:14px}
+  .disclaimer{background:var(--mist-2);border:1px solid var(--mist);padding:14px 18px;margin-bottom:22px;font-size:14.5px}
 
-  /* ---------- POTVRZENÍ (banner) ---------- */
-  .confirm-bar{position:fixed;left:50%;top:18px;transform:translate(-50%,-140%);z-index:50;width:min(560px,calc(100% - 28px));background:var(--white);border-top:5px solid var(--teal);box-shadow:0 22px 60px rgba(10,40,40,.3);padding:20px 22px;display:flex;gap:16px;align-items:flex-start;transition:transform .45s cubic-bezier(.2,.9,.3,1.2)}
+  .confirm-bar{position:fixed;left:50%;top:18px;transform:translate(-50%,-140%);z-index:50;width:min(560px,calc(100% - 28px));background:var(--white);border-top:5px solid var(--teal);box-shadow:0 22px 60px rgba(10,40,40,.3);padding:20px 22px;display:flex;gap:16px;align-items:flex-start;transition:transform .45s}
   .confirm-bar.show{transform:translate(-50%,0)}
   .confirm-bar.err{border-top-color:var(--err)}
-  .confirm-bar .ci{flex:none;width:44px;height:44px;border-radius:50%;background:var(--mist);color:var(--teal);display:grid;place-items:center}
-  .confirm-bar.err .ci{background:#fdecea;color:var(--err)}
   .confirm-bar h3{font-size:18px;margin-bottom:4px}
   .confirm-bar p{margin:0;font-size:15px}
-  .confirm-bar .x{margin-left:auto;background:none;border:0;font-size:24px;line-height:1;color:#9aabaf;cursor:pointer;padding:0 4px}
-
+  .confirm-bar .x{margin-left:auto;background:none;border:0;font-size:24px;line-height:1;color:#9aabaf;cursor:pointer}
   .demo-flag{background:#fff4d6;color:#6a5100;text-align:center;font-size:14px;padding:8px 14px}
 
-  /* ---------- MOBIL ---------- */
   @media (max-width:880px){
-    .hero-grid,.intro,.sign-grid{grid-template-columns:1fr;gap:36px}
-    .hero-grid{padding:40px 0 100px}
-    section{padding:64px 0}
-    .steps{grid-template-columns:1fr;gap:0}
-    .steps::before{top:34px;bottom:34px;left:33px;right:auto;border-top:0;border-left:2px dashed #9fd6cf}
-    .step{display:grid;grid-template-columns:68px 1fr;gap:0 18px;text-align:left;padding:0 0 26px}
-    .step-ico{margin:0;grid-row:span 2}
-    .step h3{margin:8px 0 4px}
+    #storyList{grid-template-columns:1fr!important}
+    .hero-grid,.sign-grid,.story-grid,.twocol{grid-template-columns:1fr;gap:34px}
+    .hero-grid{padding:36px 0 20px}
+    section{padding:60px 0}
+    .chain{grid-template-columns:1fr}
+    .arrow{flex-direction:row;gap:8px;min-width:0;padding:2px 0}
+    .arrow i{transform:rotate(90deg)}
+    .vgrid,.qgrid{grid-template-columns:1fr}
+    .vcard.wide{grid-column:auto}
     .sheet-row{grid-template-columns:44px 1fr;gap:2px 10px;padding:13px 16px}
     .sheet-row .rl,.sheet-row .dt{grid-column:2;font-size:13.5px;color:#6b7a80}
-    .sheet-row .rl{display:inline}
     .sheet-row.head{display:none}
     details .gd dl{grid-template-columns:1fr;gap:2px}
     details .gd dd{margin-bottom:10px}
-  }
-  @media (max-width:480px){
-    body{font-size:16px}
-    .hero-actions .btn{width:100%}
-    .counter-card{padding:26px 22px}
+    .tn-brand{display:none}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<div class="demo-flag" id="demoFlag" hidden>Náhledový režim – formulář ani seznam ještě nejsou napojené na Google tabulku (vlož API_URL v index.html).</div>
+<div class="demo-flag" id="demoFlag" hidden>Náhledový režim – formuláře ani seznam ještě nejsou napojené (vyplň API_URL a STORIES_API_URL v CONFIG).</div>
 
-<!-- =================== HERO =================== -->
-<header class="hero">
+<nav class="topnav" aria-label="Hlavní navigace">
+  <div class="wrap">
+    <a href="#uvod" class="tn-brand">Záleží nám na Hnízdě</a>
+    <ul>
+      <li><a class="tn" href="#organizace">Jak to funguje</a></li>
+      <li><a class="tn" href="#zasady">Co navrhujeme</a></li>
+      <li><a class="tn" href="#hodnoty">Jaké Hnízdo chceme</a></li>
+      <li><a class="tn" href="#postup">Postup</a></li>
+      <li><a class="tn" href="#pribeh">Příběhy</a></li>
+      <li><a class="tn" href="#historie">Historie</a></li>
+      <li><a class="tn tn-cta" href="#podepsat">Podepsat</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ ÚVOD ============ -->
+<header class="hero" id="uvod">
   <div class="wrap hero-inner">
-    <div class="brand">
-      <img src="https://hnizdobeskydy.cz/wp-content/uploads/2026/08/logo-hnizdo-beskydy.png" alt="Logo spolku Hnízdo Beskydy">
-      <span>Výzva členů spolku<br>Hnízdo Beskydy z.s.</span>
-    </div>
     <div class="hero-grid">
       <div>
-        <span class="eyebrow">Společná výzva výkonnému výboru</span>
+        <span class="eyebrow tag">Iniciativa členů spolku a rodičů</span>
         <h1>Záleží nám na Hnízdě.</h1>
-        <p class="lead">Chceme mít hlas v jeho budoucnosti.</p>
+        <p style="margin-top:22px">Hnízdo je dílem rodičů, pedagogů a dalších lidí, kteří do něj vložili čas, energii i důvěru. Chceme, aby bylo dobře řízené a aby mělo pravidla, která vydrží víc než jedno vedení.</p>
+        <p>Proto navrhujeme pět jednoduchých zásad: kdo volí a odvolává vedení spolku, jak se předchází střetu zájmů a jak se o důležitých věcech informuje. Mluvíme k celé komunitě – členům, rodičům i zaměstnancům.</p>
         <div class="hero-actions">
-          <a href="#podepsat" class="btn">Připojit podpis</a>
-          <a href="#vyzva" class="btn btn-ghost">Přečíst výzvu</a>
+          <a href="#podepsat" class="btn">Podpořit iniciativu</a>
+          <a href="#pribeh" class="btn btn-ghost">Sdílet svou zkušenost</a>
         </div>
       </div>
       <aside class="counter-card" aria-live="polite">
         <div class="counter-num" id="counterNum">–</div>
         <div class="counter-label" id="counterLabel">ověřených podpisů</div>
-        <p class="counter-sub">Každý podpis je ověřený přes e-mail podepisujícího. <a href="#listina">Zobrazit podpisovou listinu</a></p>
+        <ul class="chips" id="roleChips"></ul>
+        <p class="counter-sub">Podpisy jsou ověřené e-mailem. <a href="#listina">Zobrazit listinu</a></p>
       </aside>
     </div>
   </div>
-  <svg class="hills" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 60 C180 20 300 30 420 48 C560 70 640 18 780 22 C920 26 1000 64 1140 54 C1260 46 1340 20 1440 30 L1440 90 L0 90Z" fill="#148282" opacity=".55"/>
-    <path d="M0 74 C160 52 280 70 420 66 C580 62 700 40 860 48 C1020 56 1120 78 1260 70 C1340 66 1400 58 1440 60 L1440 90 L0 90Z" fill="#fbfcfc"/>
-  </svg>
+  <svg class="hills" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C180 14 300 24 420 40 C560 62 640 12 780 16 C920 20 1000 56 1140 46 C1260 38 1340 14 1440 24 L1440 80 L0 80Z" fill="#148282" opacity=".5"/><path d="M0 64 C160 44 280 60 420 56 C580 52 700 34 860 40 C1020 48 1120 68 1260 60 C1340 56 1400 50 1440 52 L1440 80 L0 80Z" fill="#fbfcfc"/></svg>
 </header>
 
 <main>
-<!-- =================== ÚVOD =================== -->
-<section>
-  <div class="wrap intro">
-    <div>
-      <span class="eyebrow">Proč výzva vzniká</span>
-      <h2>Hnízdo jsme zakládali společně.</h2>
-    </div>
-    <div>
-      <p>Hnízdo vznikalo jako společný projekt založený na důvěře, otevřené komunikaci a spolurozhodování. Jako zakládající a stávající členové spolku chceme na tyto hodnoty navázat a obnovit možnost členů ovlivňovat jeho směřování.</p>
-      <p>Proto předkládáme výkonnému výboru společnou výzvu ke změně stanov, otevřenému hospodaření a jasným pravidlům rozhodování.</p>
-    </div>
-  </div>
-</section>
-
-<!-- =================== ZNĚNÍ VÝZVY =================== -->
-<section class="appeal-sec" id="vyzva">
+<!-- ============ ORGANIZACE ============ -->
+<section id="organizace">
   <div class="wrap">
-    <article class="appeal">
-      <span class="appeal-tag">Znění výzvy</span>
-      <h2>Výzva ke změně stanov a obnovení spolurozhodování členů</h2>
-      <p class="addr">Výkonnému výboru spolku Hnízdo Beskydy z.s.</p>
+    <div class="sec-head">
+      <span class="eyebrow">Jak je Hnízdo uspořádané</span>
+      <h2>Dvě organizace, jeden uzavřený kruh</h2>
+      <p>Školu a lesní mateřskou školu provozuje školská právnická osoba (ŠPO). Jejím zřizovatelem je spolek Hnízdo Beskydy z.s. Podle stanov a zřizovací listiny je dnes rozhodování uspořádané takto:</p>
+    </div>
 
-      <!-- SEM PŘIJDE CELÉ ZNĚNÍ VÝZVY. Stejný text uprav i v Code.gs (VYZVA_HTML), aby PDF odpovídalo webu. -->
-      <p class="appeal-preamble">My, níže podepsaní členové spolku Hnízdo Beskydy, se obracíme na výkonný výbor s touto společnou výzvou. Žádáme:</p>
-      <ol class="demands">
-        <li><strong>Vrátit rozhodování členům.</strong>Obnovit členskou schůzi jako nejvyšší orgán spolku s pravomocí volit a odvolávat členy výkonného výboru.</li>
-        <li><strong>Pravidelné volby.</strong>Zkrátit funkční období výboru na nejvýše čtyři roky a po schválení nových stanov uspořádat volby.</li>
-        <li><strong>Otevřené hospodaření a komunikaci.</strong>Zajistit členům přehled o rozhodování, financích a způsobu vyřizování jejich návrhů.</li>
-        <li><strong>Předcházet střetu zájmů.</strong>Oddělit členství ve výkonném výboru od zaměstnání ve škole a nastavit nezávislé posuzování podnětů týkajících se jejího vedení.</li>
-        <li><strong>Společné jednání o změnách.</strong>Setkat se se zástupci výboru a domluvit konkrétní postup úpravy stanov a dalšího fungování spolku.</li>
-      </ol>
-      <p class="appeal-foot">Svým podpisem se připojujete <b>k tomuto znění výzvy</b>. Podpisová listina bude předána výkonnému výboru.</p>
-    </article>
+    <div class="chain" role="group" aria-label="Schéma orgánů">
+      <div class="node"><b>Členská schůze</b>všichni členové spolku</div>
+      <div class="arrow no"><i>✕</i>nevolí a neodvolává</div>
+      <div class="node hot"><b>Výkonný výbor</b>3 členové; dva z nich jsou ředitelka a zástupkyně ředitelky školy</div>
+      <div class="arrow"><i>→</i>jmenuje</div>
+      <div class="node"><b>Rada ŠPO</b>3 členové</div>
+      <div class="arrow"><i>→</i>jmenuje a odvolává</div>
+      <div class="node"><b>Ředitelka školy</b>zároveň členka výkonného výboru</div>
+    </div>
+    <p class="chain-note">Výkonný výbor je podle stanov zároveň statutárním i nejvyšším orgánem spolku. Členskou schůzi mohou mimořádně svolat tři členové (čl. 11 odst. 10), ale rozhodovat o složení výboru nemůže. Pravomoc jmenovat Radu ŠPO má zřizovatel, tedy spolek; stanovy ji nesvěřují členské schůzi, takže ji v praxi vykonává výkonný výbor.</p>
+
+    <div class="twocol">
+      <div>
+        <table class="who">
+          <thead><tr><th>Když chceme…</th><th>Rozhoduje</th></tr></thead>
+          <tbody>
+            <tr><td>změnit stanovy spolku<small>čl. 12 odst. 8 a)</small></td><td>výkonný výbor</td></tr>
+            <tr><td>přijmout nového člena spolku<small>čl. 12 odst. 8 j)</small></td><td>výkonný výbor</td></tr>
+            <tr><td>doplnit uvolněné místo ve výboru<small>čl. 12 odst. 5</small></td><td>zbývající členové výboru</td></tr>
+            <tr><td>odvolat člena výboru<small>čl. 12 odst. 9 c)</small></td><td>výkonný výbor</td></tr>
+            <tr><td>schválit rozpočet spolku<small>čl. 12 odst. 8 c)</small></td><td>výkonný výbor</td></tr>
+            <tr><td>zrušit spolek a vypořádat majetek<small>čl. 12 odst. 8 d), čl. 14</small></td><td>výkonný výbor</td></tr>
+            <tr><td>jmenovat ředitelku školy<small>zřizovací listina, čl. II odst. 3</small></td><td>Rada ŠPO</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="box">
+        <h3>Co podle stanov dělá členská schůze</h3>
+        <ul>
+          <li>kontroluje činnost výkonného výboru a navrhuje úpravy jeho rozhodnutí,</li>
+          <li>přijímá koncepci a cíle spolku na další období,</li>
+          <li>připomínkuje zprávu o činnosti, účetní uzávěrku, rozpočet a vnitřní pravidla.</li>
+        </ul>
+        <h3 style="margin-top:18px">Co z toho plyne</h3>
+        <ul>
+          <li>Podněty k vedení školy dnes posuzují lidé, kteří školu vedou.</li>
+          <li>Ani většinový nesouhlas členů sám o sobě nevede ke změně ve výboru.</li>
+          <li>O zásadních věcech spolku mohou rozhodnout dvě osoby (výbor je usnášeníschopný při dvou členech).</li>
+        </ul>
+        <p class="src">Zdroj: stanovy spolku z 13. 7. 2022, zřizovací listina ŠPO, školský zákon (§ 129 a § 132). Stav k 23. 12. 2026.</p>
+      </div>
+    </div>
+    <p style="max-width:760px;margin-top:28px">Spolek a škola spolu mají a mají mít úzce spolupracovat. Společná vize, prostory i administrativa ale nevyžadují, aby obě organizace řídili titíž lidé. Nejde o výměnu lidí, nejde o hledání viníků, jde o pravidla.</p>
   </div>
 </section>
 
-<!-- =================== POSTUP =================== -->
-<section>
+<!-- ============ ZÁSADY ============ -->
+<section class="alt" id="zasady">
   <div class="wrap">
-    <div class="steps-head">
-      <span class="eyebrow">Jak podpis probíhá</span>
-      <h2>Tři kroky, zhruba minuta času</h2>
+    <div class="sec-head">
+      <span class="eyebrow">Co navrhujeme</span>
+      <h2>Pět zásad pro Hnízdo, které vydrží</h2>
+      <p>Jde o návrh k diskusi, ne o hotové stanovy. Konkrétní znění připraví pracovní skupina a schválí členové.</p>
     </div>
-    <div class="steps">
-      <div class="step">
-        <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
-        <h3>Vyplníte formulář</h3>
-        <p>Jméno, e-mail a potvrzení, že jste zakládajícím členem spolku.</p>
+    <div class="vgrid">
+      <div class="vcard"><h3><i>1</i>Členská schůze volí a odvolává výbor</h3><p>Členská schůze je nejvyšším orgánem spolku a rozhoduje o jeho zásadních věcech včetně složení výkonného výboru.</p></div>
+      <div class="vcard"><h3><i>2</i>Pravidelné volby</h3><p>Funkční období výboru nejvýše čtyři roky. Po schválení nových stanov se uskuteční volby.</p></div>
+      <div class="vcard"><h3><i>3</i>Otevřené hospodaření a komunikace</h3><p>Členové mají srozumitelné informace o financích, plánovaných investicích a důležitých rozhodnutích a vědí, jak se vyřizují jejich podněty.</p></div>
+      <div class="vcard"><h3><i>4</i>Žádný střet zájmů</h3><p>Členství ve výkonném výboru je neslučitelné se zaměstnáním ve škole a s postavením osoby blízké jejím zaměstnancům. Podněty k vedení školy posuzuje někdo nezávislý.</p></div>
+      <div class="vcard wide"><h3><i>5</i>Společný postup</h3><p>Změny připraví pracovní skupina členů spolku s podporou odborníků a projedná je členská schůze. Chceme spolupracovat s výkonným výborem, vedením školy, pedagogy i rodiči. Společná vize Hnízda zůstává, mění se jen pravidla rozhodování.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HODNOTY ============ -->
+<section id="hodnoty">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Jaké Hnízdo chceme</span>
+      <h2>Pravidla jsou prostředek, ne cíl</h2>
+      <p>Hnízdo vzniklo z touhy vytvořit pro děti prostředí svobody, respektu, blízkosti přírody a opravdových vztahů. Věříme, že způsob, jakým spolu dospělí rozhodujeme a komunikujeme, je jedna z nejdůležitějších věcí, které dětem předáváme. Co chceme děti učit, máme především sami žít.</p>
+    </div>
+    <div class="vgrid">
+      <div class="vcard"><h3>Demokracii, kterou sami žijeme</h3><p>Demokracie patřila k základním principům, na kterých Hnízdo vznikalo. Děti potřebují zažívat samostatné myšlení, vyjádření názoru a odpovědnost za společná rozhodnutí také u nás dospělých.</p></div>
+      <div class="vcard"><h3>Bezpečí a důvěru ve vztazích</h3><p>Prostředí, kde se děti, rodiče i pedagogové mohou ozvat, vyjádřit nesouhlas nebo upozornit na chybu bez obav z následků, kde umíme přijmout zpětnou vazbu a hledat cestu k nápravě.</p></div>
+      <div class="vcard"><h3>Skutečný hlas rodičů, pedagogů a dětí</h3><p>Lidé, kterých se rozhodnutí týkají, se mají na jejich vzniku přiměřeně podílet: být přizváni včas, mít potřebné informace a vědět, jak bylo s jejich návrhy naloženo. Prostor vidíme například v poradních kruzích s předem vymezenými možnostmi rozhodování.</p></div>
+      <div class="vcard"><h3>Podporu pro vedení školy i pedagogy</h3><p>Řízení školy a školky je náročná a odpovědná práce. Rozdělení kompetencí může předcházet přetížení a uvolnit čas pro pedagogické vedení a péči o tým. Pedagogové potřebují čas na přípravu, vzdělávání, supervizi a odpočinek a možnost mluvit o svých potřebách.</p></div>
+      <div class="vcard"><h3>Živou komunitu a sdílenou odpovědnost</h3><p>V Hnízdě je velké množství zkušeností, schopností a ochoty pomáhat. Chceme pro ně vytvořit prostor: zapojovat rodiče podle jejich možností a odbornosti a důvěřovat si navzájem.</p></div>
+      <div class="vcard"><h3>Hnízdo, které nás přesahuje</h3><p>Hnízdo vyrostlo díky mnoha lidem, kteří do něj vložili čas, schopnosti, důvěru i vlastní peníze. Chceme, aby dobře fungovalo i při změnách ve vedení, odchodu jednotlivců nebo příchodu nových generací rodičů a dětí.</p></div>
+    </div>
+
+    <div class="twocol" style="margin-top:44px">
+      <div class="box">
+        <h3>Co chceme zachovat</h3>
+        <ul>
+          <li>blízkost přírody a učení v reálném světě,</li>
+          <li>respekt k jedinečnosti každého dítěte,</li>
+          <li>svobodu spojenou s odpovědností,</li>
+          <li>vztahy napříč věkovými skupinami,</li>
+          <li>společné slavnosti, tradice a rituály,</li>
+          <li>prostor pro tvořivost a vlastní iniciativu,</li>
+          <li>spolupráci rodin a pedagogů a komunitní charakter školy i školky.</li>
+        </ul>
+        <p class="src">Vážíme si práce všech, kdo se na vzniku, budování i současném fungování Hnízda podíleli a podílejí.</p>
       </div>
-      <div class="step">
-        <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></div>
-        <h3>Přijde vám e-mail</h3>
-        <p>Do pár minut dorazí ověřovací zpráva. Pokud ji nevidíte, mrkněte do spamu nebo hromadné pošty.</p>
-      </div>
-      <div class="step">
-        <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
-        <h3>Potvrdíte podpis</h3>
-        <p>Kliknutím na odkaz v e-mailu je podpis platný a započítá se. Bez potvrzení se nezapočítá.</p>
+      <div>
+        <table class="who">
+          <thead><tr><th>Co potřebujeme zachovat</th><th>Jak toho dosáhnout</th></tr></thead>
+          <tbody>
+            <tr><td>společnou vizi</td><td>společné strategické plánování</td></tr>
+            <tr><td>finanční spolupráci</td><td>transparentní smlouvy a rozpočty</td></tr>
+            <tr><td>sdílenou administrativu</td><td>jasné rozdělení odpovědností</td></tr>
+            <tr><td>rychlé rozhodování</td><td>vymezení kompetencí</td></tr>
+            <tr><td>vzájemnou informovanost</td><td>pravidelná společná setkání</td></tr>
+            <tr><td>kontinuitu fungování</td><td>postupné předávání funkcí</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:15.5px;margin:14px 0 0">Spolek a škola jsou propojené – sdílejí historii, hodnoty, prostory i některé zaměstnance. Propojenost ale nevyžaduje, aby obě organizace řídili titíž lidé. Oddělení rozhodovacích rolí neznamená rozdělení Hnízda. Konkrétní podobu navrhne pracovní skupina a schválí členové.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- =================== FORMULÁŘ =================== -->
+<!-- ============ POSTUP ============ -->
+<section id="postup">
+  <div class="wrap">
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow">Další postup</span>
+      <h2>Jak to bude pokračovat</h2>
+    </div>
+
+    <div class="meeting">
+      <h3>Mimořádná členská schůze</h3>
+      <div class="when" id="meetingWhen">čtvrtek 14. ledna 2027 od 16:30</div>
+      <p id="meetingWhere">Hnízdo, Ostravice ev. č. 906 (sídlo spolku)</p>
+      <p>Schůzi svolávají členové spolku podle čl. 11 odst. 10 stanov. Pozvánku s programem a zdůvodněním mají dostat všichni členové. Svolavatelé navrhují přizvat jako hosty také rodiče (zákonné zástupce dětí ZŠ a LMŠ) bez hlasovacího práva; o jejich přítomnosti rozhodnou členové na začátku schůze. Termín a místo potvrdí pozvánka.</p>
+    </div>
+
+    <ol class="roadmap">
+      <li><h3>Podpisy a příběhy</h3><p>Do <span id="storiesDeadline">10. ledna 2027</span> sbíráme podpisy a osobní zkušenosti. Příběhy přečte neutrální osoba. Ty, k nimž autoři dali souhlas, se představí na členské schůzi a po kontrole mohou být zveřejněny zde.</p></li>
+      <li><h3>Mimořádná členská schůze</h3><p>Členové projednají rámec zásad, zvolí pracovní skupinu o 3 až 5 členech, požádají orgány spolku o zdrženlivost při personálních změnách a stanoví termín další schůze.</p></li>
+      <li><h3>Pracovní skupina připraví návrh</h3><p>Návrh změn stanov a pravidel se rozešle členům nejméně 14 dní před další schůzí.</p></li>
+      <li><h3>Další členská schůze</h3><p>Členové rozhodnou o konkrétních změnách a o volbách. Schůze se má konat nejpozději do 12. února 2027.</p></li>
+      <li><h3>Informujeme</h3><p>Výsledky, termíny a další kroky budeme zveřejňovat zde.</p></li>
+    </ol>
+    <p class="notice center" style="max-width:820px;margin-top:10px">Podpisy a příběhy nejsou hlasování. Rozhodovat budou členové spolku na členské schůzi. Podpisy ukazují, kolik lidí z komunity změnu podporuje.</p>
+  </div>
+</section>
+
+<!-- ============ PODPIS ============ -->
 <section class="sign-sec" id="podepsat">
   <div class="wrap sign-grid">
     <div class="sign-side">
-      <span class="eyebrow">Připojte se k výzvě</span>
-      <h2>Připojte svůj podpis</h2>
-      <p>Jste zakládajícím členem spolku Hnízdo Beskydy? Přečtěte si znění výzvy. Pokud její požadavky podporujete, připojte svůj podpis na podpisovou listinu.</p>
-      <p>Svým podpisem podpoříte společnou žádost o změnu stanov a obnovení spolurozhodování členů.</p>
-      <div class="note">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <div>Váš e-mail se nikde nezveřejní. Slouží jen k ověření, že podpis zadal skutečně majitel adresy.</div>
-      </div>
+      <span class="eyebrow">Připojte se</span>
+      <h2>Podpořte iniciativu</h2>
+      <p>Podepsat může člen spolku, rodič bez členství, bývalý člen nebo rodič i zaměstnanec spolku či školy. Podpis znamená, že souhlasíte s pěti zásadami výše a že chcete, aby se o nich jednalo.</p>
+      <div class="note">Váš e-mail se nikde nezveřejní. Slouží jen k ověření podpisu. U zaměstnanců se jméno nezveřejňuje nikdy, započítá se jen do počtu.</div>
     </div>
 
     <div class="form-card">
       <form id="signForm" novalidate>
-        <div class="field">
-          <label for="f-name">Jméno a příjmení <span class="req">*</span></label>
-          <input type="text" id="f-name" name="name" autocomplete="name" maxlength="100" required>
-        </div>
-        <div class="field">
-          <label for="f-email">E-mail <span class="req">*</span></label>
-          <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" maxlength="200" required>
-          <div class="hint">Na tuto adresu pošleme odkaz pro potvrzení podpisu.</div>
-        </div>
-
-        <div id="roleBox"></div>
-
-        <label class="check required-check">
-          <input type="checkbox" id="f-consent" required>
-          <span>Souhlasím se zpracováním svých údajů pro účely této výzvy a s uvedením svého jména na podpisové listině předané výkonnému výboru. <span class="req">*</span>
-          <small><a href="#gdpr">Jak s údaji nakládáme</a></small></span>
-        </label>
-        <label class="check">
-          <input type="checkbox" id="f-publish" checked>
-          <span>Souhlasím se zveřejněním svého jména na této stránce.
-          <small>Nepovinné. Bez souhlasu se podpis započítá jen do celkového počtu.</small></span>
-        </label>
-
+        <div class="field"><label for="f-name">Jméno a příjmení <span class="req">*</span></label><input type="text" id="f-name" autocomplete="name" maxlength="100" required></div>
+        <div class="field"><label for="f-email">E-mail <span class="req">*</span></label><input type="email" id="f-email" autocomplete="email" inputmode="email" maxlength="200" required><div class="hint">Na tuto adresu pošleme odkaz pro potvrzení podpisu.</div></div>
+        <div class="field"><label>Kdo jste? <span class="req">*</span></label><div id="roleBox"></div></div>
+        <label class="check"><input type="checkbox" id="f-consent" required><span>Souhlasím se zpracováním svých údajů pro účely této iniciativy a s uvedením svého jména na podpisové listině předané členské schůzi. <span class="req">*</span><small><a href="#gdpr" onclick="document.getElementById('gdpr').open=true">Jak s údaji nakládáme</a></small></span></label>
+        <label class="check" id="publishWrap"><input type="checkbox" id="f-publish"><span>Souhlasím se zveřejněním svého jména na této stránce.<small>Nepovinné. Bez souhlasu se podpis započítá jen do počtu.</small></span></label>
         <div class="hp" aria-hidden="true"><label>Web <input type="text" id="f-web" tabindex="-1" autocomplete="off"></label></div>
-
         <div class="form-error" id="formError" role="alert"></div>
-        <button type="submit" class="btn" id="submitBtn"><span class="spinner"></span><span class="lbl">Podepsat výzvu</span></button>
+        <button type="submit" class="btn" id="submitBtn"><span class="spinner"></span><span class="lbl">Podepsat</span></button>
         <p class="gdpr-link">Po odeslání vám přijde ověřovací e-mail.</p>
       </form>
-
       <div class="success" id="successBox" aria-live="polite">
-        <div class="success-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></div>
         <h3 id="successTitle">Zkontrolujte e-mail</h3>
-        <p id="successText">Na adresu <span class="mail" id="successMail"></span> jsme poslali odkaz. Podpis bude platný, až na něj kliknete.</p>
+        <p id="successText"></p>
         <p class="hint">Nic nepřišlo? Podívejte se do spamu nebo složky Hromadné.</p>
         <button type="button" class="linkbtn" id="resendBtn">Poslat e-mail znovu</button>
         <button type="button" class="linkbtn" id="resetBtn">Podepsat za jinou osobu</button>
@@ -355,55 +461,115 @@
   </div>
 </section>
 
-<!-- =================== PODPISOVÁ LISTINA =================== -->
+<!-- ============ LISTINA ============ -->
 <section id="listina">
   <div class="wrap">
     <div class="list-head">
-      <div>
-        <span class="eyebrow">Transparentně a veřejně</span>
-        <h2>Podpisová listina</h2>
-      </div>
+      <div><span class="eyebrow">Transparentně</span><h2>Podpisová listina</h2></div>
       <div class="list-count" id="listCount"></div>
     </div>
-    <div class="sheet" id="sheet">
-      <div class="sheet-row head"><span>Č.</span><span>Jméno</span><span>Členství</span><span>Podepsáno</span></div>
-      <div id="sheetBody">
-        <div class="sheet-row"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span></div>
-        <div class="sheet-row"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span></div>
-      </div>
+    <div class="sheet">
+      <div class="sheet-row head"><span>Č.</span><span>Jméno</span><span>Kdo je</span><span>Podepsáno</span></div>
+      <div id="sheetBody"><div class="sheet-row"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span></div></div>
       <div class="sheet-foot" id="sheetFoot" hidden><span id="hiddenNote"></span><button class="more-btn" id="moreBtn" hidden>Zobrazit všechny</button></div>
     </div>
   </div>
 </section>
+
+<!-- ============ PŘÍBĚHY ============ -->
+<section class="alt" id="pribeh">
+  <div class="wrap story-grid">
+    <div class="story-side">
+      <span class="eyebrow">Osobní zkušenost</span>
+      <h2>Napište nám, jak to vidíte vy</h2>
+      <p>Pokud máte osobní zkušenost z Hnízda – dobrou, nebo špatnou – můžete ji poslat anonymně, nebo pod svým jménem. Zkušenosti potřebujeme slyšet, aby členové při rozhodování viděli víc než čísla.</p>
+      <p>Příběhy nečte nikdo z organizátorů. Čte je neutrální osoba. Sami rozhodnete, zda se text smí přečíst na členské schůzi a zda se smí zveřejnit na tomto webu. Na web se dostane jen po kontrole neutrální osoby a jen s vaším souhlasem.</p>
+      <div class="rules">
+        <b>Prosíme:</b>
+        <ul>
+          <li>Pište o tom, co jste sami zažili, ne o domněnkách.</li>
+          <li>Neuvádějte jména dalších lidí ani údaje o dětech. Pište „vedení“, „kolega“, „jedno dítě“.</li>
+          <li>Jméno uvádět nemusíte. Pokud ho uvedete, zobrazí se jen tam, kde k tomu dáte souhlas. Bez jména nezjišťujeme, kdo jste, ale styl psaní nebo konkrétní událost vás mohou prozradit.</li>
+          <li>Neurážejte a nenařčujte konkrétní osoby. Text, který by někoho zjevně pomlouval, neutrální osoba nezveřejní.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="form-card">
+      <form id="storyForm" novalidate>
+        <div class="field"><label for="s-role">Z jaké pozice píšete? <span style="font-weight:400">(nepovinné)</span></label>
+          <select id="s-role"><option value="">Nechci uvádět</option><option>Člen spolku</option><option>Rodič</option><option>Bývalý člen nebo rodič</option><option>Zaměstnanec</option><option>Jiné</option></select></div>
+        <div class="field"><label for="s-name">Jméno <span style="font-weight:400">(nepovinné – nechte prázdné, pokud chcete zůstat anonymní)</span></label>
+          <input type="text" id="s-name" maxlength="100" autocomplete="off"></div>
+        <div class="field"><label for="s-text">Vaše zkušenost <span class="req">*</span></label>
+          <textarea id="s-text" maxlength="3000" placeholder="Co se stalo, jak jste to vnímali a co by vám pomohlo?"></textarea>
+          <div class="counter-chars"><span id="sChars">0</span> / 3000</div></div>
+        <label class="check"><input type="checkbox" id="s-consent-meeting"><span>Souhlasím, aby byl můj text přečten nebo představen na mimořádné členské schůzi.<small>Pokud jste uvedli jméno, zazní jen s tímto souhlasem a jen pokud nezaškrtnete níže „bez jména“.</small></span></label>
+        <label class="check"><input type="checkbox" id="s-consent-web"><span>Souhlasím, aby byl můj text po kontrole neutrální osobou zveřejněn na tomto webu.<small>Může být upraven jen kvůli odstranění jmen třetích osob a překlepů.</small></span></label>
+        <label class="check"><input type="checkbox" id="s-noname"><span>I když jsem uvedl(a) jméno, zveřejněte text bez jména.</span></label>
+        <div class="hint" style="margin:-2px 0 14px">Zaškrtněte alespoň jeden souhlas. Bez souhlasu s přečtením nebo zveřejněním nemá smysl text odesílat.</div>
+        <div class="hp" aria-hidden="true"><label>Web <input type="text" id="s-web" tabindex="-1" autocomplete="off"></label></div>
+        <div class="form-error" id="storyError" role="alert"></div>
+        <button type="submit" class="btn" id="storyBtn"><span class="spinner"></span><span class="lbl">Odeslat</span></button>
+        <p class="gdpr-link">Příběhy přijímáme do <span id="storiesDeadline2">10. ledna 2027</span>.</p>
+      </form>
+      <div class="success" id="storyOk" aria-live="polite">
+        <h3>Děkujeme, příběh dorazil</h3>
+        <p>Nikdo z organizátorů ho neuvidí. Přečte ho neutrální osoba.</p>
+        <button type="button" class="linkbtn" id="storyAgain">Napsat další</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zverejnene" hidden>
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Zkušenosti z komunity</span><h2>Zveřejněné příběhy</h2><p>Zveřejňujeme jen texty, ke kterým dali autoři souhlas a které zkontrolovala neutrální osoba. Jde o osobní zkušenosti jednotlivců, ne o stanovisko organizátorů.</p></div>
+    <div id="storyList" class="qgrid" style="grid-template-columns:repeat(2,1fr)"></div>
+  </div>
+</section>
+
+<!-- ============ HISTORIE ============ -->
+<section id="historie">
+  <div class="wrap">
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow">Historie Hnízda</span>
+      <h2>Příběh, který začal dávno před vznikem spolku</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-when">Před více než deseti lety</div><h3>Počátky</h3><p>Náš příběh začal u lesního klubu Bezinka. Důležitý pro nás byl pobyt v přírodě, respekt k dětem a rodičům, důvěra a společné tvoření prostředí, ve kterém bude dětem dobře.</p></div>
+      <div class="tl-item"><div class="tl-when">Další roky</div><h3>Děti rostly a vznikala komunitní škola</h3><p>Chtěli jsme na zkušenost ze školky navázat i ve školním věku. Naše děti byly domškoláky a za jejich vzdělávání jsme odpovídali my rodiče. Společně s pedagogy jsme pro ně vytvářeli prostor k učení. Nejprve přibyla školní jurta, později jsme našli zázemí na chatě Ostrá. Podíleli jsme se na výuce, vaření i každodenním provozu.</p></div>
+      <div class="tl-item"><div class="tl-when">2020</div><h3>Nový začátek a vznik Hnízda</h3><p>Po neshodách o směřování, komunikaci a způsobu rozhodování jsme se většinově rozhodli pokračovat jinde. Založili jsme spolek VlesEDU z.s. a zahnízdili na horské chatě Orlí hnízdo ve Pstruží. Chtěli jsme zachovat respektující přístup a společně rozhodovat o tom, co budujeme.</p></div>
+      <div class="tl-item"><div class="tl-when">Další rozvoj</div><h3>Vstup do školského rejstříku</h3><p>Potřebovali jsme více pedagogů a stabilnější podmínky. Chtěli jsme, aby škola zůstala dostupná i pro rodiny s více dětmi a aby byli pedagogové dobře ohodnoceni. Se vstupem do rejstříku jsme spojovali naději na stabilnější financování při zachování našich hodnot.</p></div>
+      <div class="tl-item"><div class="tl-when">2022</div><h3>Nové zázemí a změna stanov</h3><p>Našli jsme chatu Svoboda – dnešní Hnízdo – a s velkým úsilím ji připravili pro provoz školy. Přijali jsme změnu stanov, kterou se nejvyšším orgánem spolku stal tříčlenný výkonný výbor. Vnímali jsme ji jako dočasné opatření, které mělo pomoci stabilizovat projekt, protože nám vznikly velké závazky. Věřili jsme, že se později vrátíme k širšímu spolurozhodování členů.</p></div>
+      <div class="tl-item now"><div class="tl-when">Dnes</div><h3>Proč přicházíme s iniciativou</h3><p>Do Hnízda jsme vložili čas, energii, finance i důvěru a záleží nám na jeho budoucnosti. Mnozí z nás mají pocit, že ubývá prostoru pro společnou debatu a že se o důležitých rozhodnutích dozvídáme až po jejich přijetí. Chceme to řešit věcně a bez hledání viníků: jasnými pravidly, otevřenou komunikací a rozhodováním, na kterém se mohou podílet všichni členové.</p></div>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<!-- =================== PATIČKA + GDPR =================== -->
 <footer>
   <div class="wrap">
+    <div class="disclaimer"><b>Kdo za webem stojí:</b> web připravují členové spolku Hnízdo Beskydy z.s. a rodiče jako neformální iniciativu. Není to oficiální web spolku, jeho orgánů ani školy a nevyjadřuje jejich stanoviska.</div>
     <details id="gdpr">
       <summary>Ochrana osobních údajů</summary>
-      <div class="gd">
-        <dl>
-          <dt>Kdo údaje zpracovává</dt><dd>Organizátoři výzvy z řad členů spolku Hnízdo Beskydy z.s., kontakt: <a href="mailto:ludveek@gmail.com">ludveek@gmail.com</a>.</dd>
-          <dt>Jaké údaje</dt><dd>Jméno a příjmení, e-mail, typ členství, datum a čas podpisu a jeho ověření.</dd>
-          <dt>K čemu</dt><dd>Sestavení podpisové listiny, ověření pravosti podpisu a předání výzvy výkonnému výboru spolku.</dd>
-          <dt>Právní základ</dt><dd>Váš souhlas udělený ve formuláři.</dd>
-          <dt>Kdo je uvidí</dt><dd>Organizátoři výzvy. Výkonný výbor obdrží jméno, typ členství a datum podpisu, nikoli e-mail. Na této stránce se zobrazí jen jméno, a to jen se samostatným souhlasem.</dd>
-          <dt>Kde jsou uloženy</dt><dd>V Google tabulce organizátorů (služby Google).</dd>
-          <dt>Jak dlouho</dt><dd>Po dobu trvání výzvy a jejího projednání, nejdéle 12 měsíců od podpisu. Poté budou smazány.</dd>
-          <dt>Vaše práva</dt><dd>Souhlas můžete kdykoli odvolat a požádat o přístup k údajům, jejich opravu nebo výmaz – stačí napsat na kontaktní e-mail.</dd>
-        </dl>
-      </div>
+      <div class="gd"><dl>
+        <dt>Správci údajů</dt><dd>Organizátoři iniciativy z řad členů spolku, kontakt: <a href="mailto:ludveek@gmail.com">ludveek@gmail.com</a>. Anonymní příběhy zpracovává samostatně neutrální osoba určená organizátory<span id="readerContact"></span>; organizátoři k nim nemají přístup.</dd>
+        <dt>Podpisy – jaké údaje</dt><dd>Jméno a příjmení, e-mail, to, kým jste (člen, rodič, bývalý člen nebo rodič, zaměstnanec), datum a čas potvrzení, souhlas se zveřejněním jména.</dd>
+        <dt>K čemu</dt><dd>Sestavení podpisové listiny, ověření podpisu a její předání členské schůzi.</dd>
+        <dt>Právní základ</dt><dd>Váš souhlas, který můžete kdykoli odvolat.</dd>
+        <dt>Kdo je uvidí</dt><dd>Organizátoři. Členské schůzi se předá jméno, to, kým jste, a datum (ne e-mail). Na webu je jméno jen se samostatným souhlasem; jména zaměstnanců se nezveřejňují nikdy.</dd>
+        <dt>Příběhy</dt><dd>Ukládáme text, čas odeslání, volitelně uvedenou pozici a volitelně jméno, dále vaše dva samostatné souhlasy (přečtení na členské schůzi, zveřejnění na webu). E-mail neukládáme a IP adresu nezjišťujeme. Jméno se použije jen pokud ho uvedete a nezaškrtnete „bez jména“. Služba Google může technické údaje evidovat sama. Text může obsahovat údaje, které vás identifikují – proto prosíme nepsat jména třetích osob.</dd>
+        <dt>Kde jsou uloženy</dt><dd>V tabulkách Google (podpisy u organizátorů, příběhy u neutrální osoby).</dd>
+        <dt>Jak dlouho</dt><dd>Po dobu iniciativy a jejího projednání, nejdéle 12 měsíců. Poté se smažou.</dd>
+        <dt>Vaše práva</dt><dd>Přístup, oprava, výmaz a odvolání souhlasu: napište na kontaktní e-mail. Příběh odeslaný anonymně nelze dohledat ani smazat, protože neznáme autora. Příběh se jménem lze stáhnout na vyžádání u neutrální osoby.</dd>
+      </dl></div>
     </details>
-    <div class="foot-line">
-      <span>Výzva členů spolku Hnízdo Beskydy z.s.</span>
-      <span>Kontakt: <a href="mailto:ludveek@gmail.com">ludveek@gmail.com</a></span>
-    </div>
+    <div class="foot-line"><span>Záleží nám na Hnízdě – iniciativa členů spolku a rodičů</span><span>Kontakt: <a href="mailto:ludveek@gmail.com">ludveek@gmail.com</a></span></div>
   </div>
 </footer>
 
 <div class="confirm-bar" id="confirmBar" role="status">
-  <div class="ci" id="confirmIco"></div>
   <div><h3 id="confirmTitle">Ověřujeme podpis…</h3><p id="confirmText">Chvilku strpení.</p></div>
   <button class="x" id="confirmClose" aria-label="Zavřít">×</button>
 </div>
@@ -411,202 +577,204 @@
 <script>
 /* =================== KONFIGURACE =================== */
 const CONFIG = {
-  // Adresa nasazené Google Apps Script aplikace (končí na /exec)
+  // Google Apps Script – podpisy (tabulka organizátora). Končí na /exec.
   API_URL: 'https://script.google.com/macros/s/AKfycbwL4QjJP1-mIk4WnwlAjqnVepHIKMuxNI3RrrurRVy7O_4DW1EMXw3L9sXk5pKiBVOt6g/exec',
-  // Kdo může podepsat. Klíče musí odpovídat CONFIG.ROLES v Code.gs.
-  // Jedna položka = povinné zaškrtávátko; více položek = výběr.
+  // Google Apps Script – příběhy (tabulka NEUTRÁLNÍ osoby, ne organizátora). Prázdné = formulář je vypnutý.
+  STORIES_API_URL: '',
+  READER_EMAIL: '',            // kontakt na neutrální osobu (volitelné)
+  MEETING_WHEN: 'čtvrtek 14. ledna 2027 od 16:30',
+  MEETING_WHERE: 'Hnízdo, Ostravice ev. č. 906 (sídlo spolku)',
+  STORIES_DEADLINE: '10. ledna 2027',
+  // Klíče musí odpovídat CONFIG.ROLES v Code.gs
   ROLES: [
-    { key: 'zakladajici', label: 'Zakládající člen', declaration: 'Prohlašuji, že jsem zakládajícím členem spolku Hnízdo Beskydy z.s.' }
-    // , { key: 'stavajici', label: 'Stávající člen', declaration: 'Jsem stávajícím členem spolku' }
+    { key: 'clen', label: 'Člen spolku' },
+    { key: 'rodic', label: 'Rodič (nejsem členem spolku)' },
+    { key: 'byvaly', label: 'Bývalý člen nebo rodič' },
+    { key: 'zamestnanec', label: 'Zaměstnanec spolku nebo školy', hideName: true }
   ],
   PAGE_SIZE: 30,
   REFRESH_MS: 60000
 };
 /* ================================================== */
-
 const DEMO = !/^https:\/\//.test(CONFIG.API_URL);
-const PREVIEW = DEMO && (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)); // vzorová data jen lokálně
+const PREVIEW = (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname));
 const $ = id => document.getElementById(id);
-const ICON_OK = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
-const ICON_ERR = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 7v6M12 17h.01"/></svg>';
-const ICON_WAIT = '<span class="spinner" style="display:block;border-color:#cfe2de;border-top-color:#009999"></span>';
+let allSigs = [], showAll = false, lastData = null, lastPayload = null;
+const plural = (n, a, b, c) => n === 1 ? a : (n >= 2 && n <= 4 ? b : c);
 
-let allSigs = [], showAll = false, lastData = null;
-
-function plural(n, one, few, many) { return n === 1 ? one : (n >= 2 && n <= 4 ? few : many); }
+/* texty z konfigurace */
+$('meetingWhen').textContent = CONFIG.MEETING_WHEN;
+$('meetingWhere').textContent = CONFIG.MEETING_WHERE;
+$('storiesDeadline').textContent = CONFIG.STORIES_DEADLINE;
+$('storiesDeadline2').textContent = CONFIG.STORIES_DEADLINE;
+if (CONFIG.READER_EMAIL) $('readerContact').textContent = ' (kontakt: ' + CONFIG.READER_EMAIL + ')';
+if ((DEMO || !CONFIG.STORIES_API_URL) && PREVIEW) $('demoFlag').hidden = false;
 
 /* ---------- API ---------- */
 async function apiGet(params) {
-  if (DEMO) return demoGet(params);
+  if (DEMO) return PREVIEW ? demoGet(params) : { ok: true, count: 0, hidden: 0, byRole: {}, signatures: [] };
   const r = await fetch(CONFIG.API_URL + '?' + new URLSearchParams(params));
   return r.json();
 }
-async function apiPost(data) {
-  if (DEMO && !PREVIEW) return { ok: false, error: 'Sběr podpisů spustíme během několika dní. Zkuste to prosím později.' };
-  if (DEMO) { await new Promise(r => setTimeout(r, 900)); return { ok: true, status: 'sent' }; }
-  const r = await fetch(CONFIG.API_URL, { method: 'POST', body: JSON.stringify(data) }); // text/plain = bez CORS preflightu
+async function apiPost(url, data) {
+  if (!/^https:\/\//.test(url)) {
+    if (PREVIEW) { await new Promise(r => setTimeout(r, 700)); return { ok: true, status: 'sent' }; }
+    return { ok: false, error: 'Tato část webu se právě spouští. Zkuste to prosím za chvíli.' };
+  }
+  const r = await fetch(url, { method: 'POST', body: JSON.stringify(data) }); // text/plain = bez CORS preflightu
   return r.json();
 }
 function demoGet(p) {
-  if (!PREVIEW) return p.action === 'confirm' ? { ok: false, error: 'Sběr podpisů zatím není spuštěný.' } : { ok: true, count: 0, hidden: 0, signatures: [] };
   if (p.action === 'confirm') return { ok: true, name: 'Jano' };
-  const names = ['Jana Nováková', 'Petr Horák', 'Lucie Křenková', 'Tomáš Valenta', 'Eva Šimečková', 'Martin Pospíšil'];
-  return { ok: true, count: 8, hidden: 2, signatures: names.map((n, i) => ({ name: n, role: 'Zakládající člen', date: (10 + i) + '. 12. 2026' })) };
+  const n = ['Jana Nováková', 'Petr Horák', 'Lucie Křenková', 'Tomáš Valenta'];
+  return { ok: true, count: 9, hidden: 4, byRole: { 'Člen spolku': 4, 'Rodič (nejsem členem spolku)': 3, 'Zaměstnanec spolku nebo školy': 2 },
+    signatures: n.map((x, i) => ({ name: x, role: i % 2 ? 'Rodič (nejsem členem spolku)' : 'Člen spolku', date: (10 + i) + '. 12. 2026' })) };
 }
 
 /* ---------- ROLE ---------- */
 function renderRoles() {
-  const box = $('roleBox');
-  if (CONFIG.ROLES.length === 1) {
-    const r = CONFIG.ROLES[0];
-    box.innerHTML = `<label class="check required-check"><input type="checkbox" id="f-role" value="${r.key}" required><span>${r.declaration} <span class="req">*</span></span></label>`;
-  } else {
-    box.innerHTML = '<div class="field"><label>Členství <span class="req">*</span></label>' +
-      CONFIG.ROLES.map(r => `<label class="check"><input type="radio" name="role" value="${r.key}" style="border-radius:50%"><span>${r.label}</span></label>`).join('') + '</div>';
-  }
+  $('roleBox').innerHTML = CONFIG.ROLES.map(r =>
+    `<label class="check"><input type="radio" name="role" value="${r.key}"><span>${r.label}</span></label>`).join('');
 }
-function selectedRole() {
-  if (CONFIG.ROLES.length === 1) return $('f-role').checked ? CONFIG.ROLES[0].key : '';
-  const r = document.querySelector('input[name=role]:checked'); return r ? r.value : '';
+const selectedRole = () => { const r = document.querySelector('input[name=role]:checked'); return r ? r.value : ''; };
+function syncPublish() {
+  const role = CONFIG.ROLES.find(r => r.key === selectedRole());
+  const off = !!(role && role.hideName);
+  $('publishWrap').classList.toggle('off', off);
+  if (off) $('f-publish').checked = false;
 }
 
 /* ---------- SEZNAM ---------- */
-async function loadList(highlightFirst) {
+async function loadList(highlight) {
   try {
     const d = await apiGet({ action: 'list' });
     if (!d.ok) throw new Error();
     lastData = d; allSigs = d.signatures || [];
-    renderCounter(d.count);
-    renderList(highlightFirst);
+    renderCounter(d);
+    renderList(highlight);
   } catch (e) {
     $('sheetBody').innerHTML = '<div class="sheet-empty">Seznam se teď nepodařilo načíst. Zkuste stránku obnovit.</div>';
   }
 }
-function renderCounter(n) {
-  const el = $('counterNum'), from = parseInt(el.textContent) || 0;
+function renderCounter(d) {
+  const n = d.count, el = $('counterNum'), from = parseInt(el.textContent) || 0;
   $('counterLabel').textContent = plural(n, 'ověřený podpis', 'ověřené podpisy', 'ověřených podpisů');
   $('listCount').textContent = n + ' ' + plural(n, 'podpis', 'podpisy', 'podpisů');
-  const t0 = performance.now(), dur = 700;
+  const chips = $('roleChips'); chips.innerHTML = '';
+  Object.entries(d.byRole || {}).forEach(([k, v]) => {
+    const li = document.createElement('li'); const b = document.createElement('b'); b.textContent = v;
+    li.appendChild(b); li.appendChild(document.createTextNode(' ' + k)); chips.appendChild(li);
+  });
+  const t0 = performance.now();
   (function tick(t) {
-    const k = Math.min(1, (t - t0) / dur);
+    const k = Math.min(1, (t - t0) / 700);
     el.textContent = Math.round(from + (n - from) * (1 - Math.pow(1 - k, 3)));
     if (k < 1) requestAnimationFrame(tick);
   })(t0);
 }
 function renderList(highlight) {
   const body = $('sheetBody'); body.innerHTML = '';
-  if (!allSigs.length) {
-    body.innerHTML = '<div class="sheet-empty">Zatím tu nikdo není. Buďte první, kdo výzvu podepíše.</div>';
-  }
-  const list = showAll ? allSigs : allSigs.slice(-CONFIG.PAGE_SIZE);
-  const offset = allSigs.length - list.length;
+  if (!allSigs.length) body.innerHTML = '<div class="sheet-empty">Zatím tu nikdo není. Buďte první.</div>';
+  const list = showAll ? allSigs : allSigs.slice(-CONFIG.PAGE_SIZE), offset = allSigs.length - list.length;
   list.slice().reverse().forEach((s, i) => {
-    const row = document.createElement('div');
-    row.className = 'sheet-row' + (highlight && i === 0 ? ' new' : '');
-    const cells = [String(offset + list.length - i), s.name, s.role, s.date];
-    ['n', 'nm', 'rl', 'dt'].forEach((cls, j) => { const c = document.createElement('span'); c.className = cls; c.textContent = cells[j]; row.appendChild(c); });
+    const row = document.createElement('div'); row.className = 'sheet-row' + (highlight && i === 0 ? ' new' : '');
+    [String(offset + list.length - i), s.name, s.role, s.date].forEach((t, j) => {
+      const c = document.createElement('span'); c.className = ['n', 'nm', 'rl', 'dt'][j]; c.textContent = t; row.appendChild(c);
+    });
     body.appendChild(row);
   });
   const hidden = lastData ? lastData.hidden : 0;
-  $('hiddenNote').textContent = hidden > 0 ? `+ ${hidden} ${plural(hidden, 'další podepsaný si nepřál', 'další podepsaní si nepřáli', 'dalších podepsaných si nepřálo')} zveřejnit jméno` : 'Seřazeno od nejnovějších podpisů';
+  $('hiddenNote').textContent = hidden > 0 ? `+ ${hidden} ${plural(hidden, 'další podpis bez zveřejněného jména', 'další podpisy bez zveřejněného jména', 'dalších podpisů bez zveřejněného jména')}` : 'Seřazeno od nejnovějších podpisů';
   $('moreBtn').hidden = showAll || allSigs.length <= CONFIG.PAGE_SIZE;
   $('sheetFoot').hidden = false;
 }
 $('moreBtn').addEventListener('click', () => { showAll = true; renderList(); });
 
-/* ---------- FORMULÁŘ ---------- */
-let lastPayload = null;
-function showError(msg) { const e = $('formError'); e.textContent = msg; e.classList.toggle('show', !!msg); }
-function setLoading(on) { const b = $('submitBtn'); b.disabled = on; b.classList.toggle('loading', on); b.querySelector('.lbl').textContent = on ? 'Odesílám…' : 'Podepsat výzvu'; }
-
+/* ---------- FORMULÁŘ PODPISU ---------- */
+const showError = (id, msg) => { const e = $(id); e.textContent = msg; e.classList.toggle('show', !!msg); };
+function setLoading(btn, on, idle) { btn.disabled = on; btn.classList.toggle('loading', on); btn.querySelector('.lbl').textContent = on ? 'Odesílám…' : idle; }
 document.addEventListener('change', e => {
-  if (e.target.matches('.check input')) {
-    document.querySelectorAll('.check').forEach(l => l.classList.toggle('is-checked', l.querySelector('input').checked));
-  }
+  if (e.target.matches('.check input')) document.querySelectorAll('.check').forEach(l => l.classList.toggle('is-checked', l.querySelector('input').checked));
+  if (e.target.name === 'role') syncPublish();
 });
-
 $('signForm').addEventListener('submit', async e => {
-  e.preventDefault(); showError('');
-  const payload = {
-    name: $('f-name').value.trim(),
-    email: $('f-email').value.trim(),
-    role: selectedRole(),
-    consent: $('f-consent').checked,
-    publish: $('f-publish').checked,
-    web: $('f-web').value
-  };
-  if (payload.name.split(/\s+/).length < 2) { showError('Vyplňte prosím jméno i příjmení.'); $('f-name').focus(); return; }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(payload.email)) { showError('Zkontrolujte prosím e-mailovou adresu.'); $('f-email').focus(); return; }
-  if (!payload.role) { showError(CONFIG.ROLES.length === 1 ? 'Potvrďte prosím, že jste zakládajícím členem spolku.' : 'Vyberte prosím typ členství.'); return; }
-  if (!payload.consent) { showError('Bez souhlasu se zpracováním údajů nelze podpis přijmout.'); return; }
-  await send(payload);
-});
-
-async function send(payload) {
-  setLoading(true);
+  e.preventDefault(); showError('formError', '');
+  const payload = { name: $('f-name').value.trim(), email: $('f-email').value.trim(), role: selectedRole(),
+    consent: $('f-consent').checked, publish: $('f-publish').checked, web: $('f-web').value };
+  if (payload.name.split(/\s+/).length < 2) return showError('formError', 'Vyplňte prosím jméno i příjmení.');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(payload.email)) return showError('formError', 'Zkontrolujte prosím e-mailovou adresu.');
+  if (!payload.role) return showError('formError', 'Vyberte prosím, kým jste.');
+  if (!payload.consent) return showError('formError', 'Bez souhlasu se zpracováním údajů nelze podpis přijmout.');
+  setLoading($('submitBtn'), true, 'Podepsat');
   try {
-    const d = await apiPost(payload);
-    if (!d.ok) { showError(d.error || 'Něco se pokazilo. Zkuste to prosím znovu.'); return; }
+    const d = await apiPost(CONFIG.API_URL, payload);
+    if (!d.ok) return showError('formError', d.error || 'Něco se pokazilo. Zkuste to prosím znovu.');
     lastPayload = payload;
-    $('successMail').textContent = payload.email;
-    if (d.status === 'already') {
-      $('successTitle').textContent = 'Tento podpis už platí';
-      $('successText').textContent = 'Výzvu jste už z této adresy podepsali a podpis je ověřený. Děkujeme!';
-      $('resendBtn').hidden = true;
-    } else {
-      $('successTitle').textContent = 'Zkontrolujte e-mail';
-      $('successText').innerHTML = 'Na adresu <span class="mail"></span> jsme poslali odkaz. Podpis bude platný, až na něj kliknete.';
-      $('successText').querySelector('.mail').textContent = payload.email;
-      $('resendBtn').hidden = false;
-    }
-    $('signForm').hidden = true; $('successBox').classList.add('show');
-    $('successBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
-  } catch (err) {
-    showError('Nepodařilo se spojit se serverem. Zkontrolujte připojení a zkuste to znovu.');
-  } finally { setLoading(false); }
+    if (d.status === 'already') { $('successTitle').textContent = 'Tento podpis už platí'; $('successText').textContent = 'Z této adresy jste už podepsali a podpis je ověřený. Děkujeme!'; $('resendBtn').hidden = true; }
+    else { $('successTitle').textContent = 'Zkontrolujte e-mail'; $('successText').textContent = 'Na adresu ' + payload.email + ' jsme poslali odkaz. Podpis bude platný, až na něj kliknete.'; $('resendBtn').hidden = false; }
+    $('signForm').hidden = true; $('successBox').classList.add('show'); $('successBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } catch (err) { showError('formError', 'Nepodařilo se spojit se serverem. Zkontrolujte připojení a zkuste to znovu.'); }
+  finally { setLoading($('submitBtn'), false, 'Podepsat'); }
+});
+$('resendBtn').addEventListener('click', async () => { if (!lastPayload) return; $('resendBtn').textContent = 'Odesílám…'; await apiPost(CONFIG.API_URL, lastPayload).catch(() => {}); $('resendBtn').textContent = 'Odesláno znovu ✓'; });
+$('resetBtn').addEventListener('click', () => { $('signForm').reset(); $('signForm').hidden = false; $('successBox').classList.remove('show'); syncPublish(); document.querySelectorAll('.check').forEach(l => l.classList.remove('is-checked')); $('resendBtn').textContent = 'Poslat e-mail znovu'; $('f-name').focus(); });
+
+/* ---------- PŘÍBĚHY ---------- */
+$('s-text').addEventListener('input', () => { $('sChars').textContent = $('s-text').value.length; });
+$('storyForm').addEventListener('submit', async e => {
+  e.preventDefault(); showError('storyError', '');
+  const text = $('s-text').value.trim();
+  if (text.length < 40) return showError('storyError', 'Napište prosím alespoň několik vět (minimálně 40 znaků).');
+  const cm = $('s-consent-meeting').checked, cw = $('s-consent-web').checked;
+  if (!cm && !cw) return showError('storyError', 'Zaškrtněte prosím alespoň jeden souhlas – s přečtením na členské schůzi, nebo se zveřejněním na webu.');
+  if (!CONFIG.STORIES_API_URL && !PREVIEW) return showError('storyError', 'Sběr příběhů se právě spouští. Zkuste to prosím za chvíli.');
+  setLoading($('storyBtn'), true, 'Odeslat');
+  try {
+    const d = await apiPost(CONFIG.STORIES_API_URL, { text, role: $('s-role').value, name: $('s-name').value.trim(), consentMeeting: cm, consentWeb: cw, noName: $('s-noname').checked, web: $('s-web').value });
+    if (!d.ok) return showError('storyError', d.error || 'Něco se pokazilo. Zkuste to prosím znovu.');
+    $('storyForm').hidden = true; $('storyOk').classList.add('show');
+  } catch (err) { showError('storyError', 'Nepodařilo se spojit se serverem. Příběh jsme neodeslali, váš text zůstal ve formuláři.'); }
+  finally { setLoading($('storyBtn'), false, 'Odeslat'); }
+});
+$('storyAgain').addEventListener('click', () => { $('storyForm').reset(); $('sChars').textContent = '0'; $('storyForm').hidden = false; $('storyOk').classList.remove('show'); document.querySelectorAll('.check').forEach(l => l.classList.remove('is-checked')); });
+
+/* ---------- ZVEŘEJNĚNÉ PŘÍBĚHY ---------- */
+async function loadStories() {
+  if (!/^https:\/\//.test(CONFIG.STORIES_API_URL)) return;
+  try {
+    const r = await fetch(CONFIG.STORIES_API_URL + '?action=list'); const d = await r.json();
+    if (!d.ok || !d.stories || !d.stories.length) return;
+    const box = $('storyList'); box.innerHTML = '';
+    d.stories.forEach(s => {
+      const c = document.createElement('div'); c.className = 'story-card';
+      const p = document.createElement('p'); p.textContent = s.text;
+      const by = document.createElement('div'); by.className = 'by'; by.textContent = [s.name || 'Anonymně', s.role].filter(Boolean).join(' · ');
+      c.appendChild(p); c.appendChild(by); box.appendChild(c);
+    });
+    $('zverejnene').hidden = false;
+  } catch (e) {}
 }
-$('resendBtn').addEventListener('click', async () => {
-  if (!lastPayload) return;
-  $('resendBtn').textContent = 'Odesílám…';
-  await apiPost(lastPayload).catch(() => {});
-  $('resendBtn').textContent = 'Odesláno znovu ✓';
-});
-$('resetBtn').addEventListener('click', () => {
-  $('signForm').reset(); $('signForm').hidden = false; $('successBox').classList.remove('show');
-  document.querySelectorAll('.check').forEach(l => l.classList.toggle('is-checked', l.querySelector('input').checked));
-  $('resendBtn').textContent = 'Poslat e-mail znovu'; $('f-name').focus();
-});
 
 /* ---------- POTVRZENÍ Z E-MAILU ---------- */
-function bar(state, title, text) {
-  const b = $('confirmBar');
-  b.classList.toggle('err', state === 'err');
-  $('confirmIco').innerHTML = state === 'ok' ? ICON_OK : state === 'err' ? ICON_ERR : ICON_WAIT;
-  $('confirmTitle').textContent = title; $('confirmText').textContent = text;
-  b.classList.add('show');
-}
+function bar(err, title, text) { const b = $('confirmBar'); b.classList.toggle('err', err); $('confirmTitle').textContent = title; $('confirmText').textContent = text; b.classList.add('show'); }
 $('confirmClose').addEventListener('click', () => $('confirmBar').classList.remove('show'));
-
 async function handleConfirm() {
   const token = new URLSearchParams(location.search).get('potvrdit');
   if (!token) return false;
   history.replaceState(null, '', location.pathname + location.hash);
-  bar('wait', 'Ověřujeme podpis…', 'Chvilku strpení.');
+  bar(false, 'Ověřujeme podpis…', 'Chvilku strpení.');
   try {
     const d = await apiGet({ action: 'confirm', token });
     if (d.ok) {
-      bar('ok', d.already ? 'Podpis už byl potvrzen' : `Děkujeme${d.name ? ', ' + d.name : ''}!`,
-        d.already ? 'Váš podpis je platný a je započítaný.' : 'Váš podpis je ověřený a započítaný. Pošlete odkaz na výzvu dalším členům.');
-      await loadList(true);
-      setTimeout(() => $('listina').scrollIntoView({ behavior: 'smooth' }), 600);
-    } else bar('err', 'Podpis se nepodařilo potvrdit', d.error || 'Odkaz je neplatný.');
-  } catch (e) { bar('err', 'Podpis se nepodařilo potvrdit', 'Zkuste odkaz z e-mailu otevřít znovu za chvíli.'); }
+      bar(false, d.already ? 'Podpis už byl potvrzen' : `Děkujeme${d.name ? ', ' + d.name : ''}!`, d.already ? 'Váš podpis je platný a započítaný.' : 'Váš podpis je ověřený a započítaný. Pošlete odkaz dál.');
+      await loadList(true); setTimeout(() => $('listina').scrollIntoView({ behavior: 'smooth' }), 600);
+    } else bar(true, 'Podpis se nepodařilo potvrdit', d.error || 'Odkaz je neplatný.');
+  } catch (e) { bar(true, 'Podpis se nepodařilo potvrdit', 'Zkuste odkaz z e-mailu otevřít znovu za chvíli.'); }
   return true;
 }
 
 /* ---------- START ---------- */
-renderRoles();
-if (PREVIEW) $('demoFlag').hidden = false;
+renderRoles(); loadStories();
 handleConfirm().then(done => { if (!done) loadList(); });
 setInterval(() => { if (!document.hidden) loadList(); }, CONFIG.REFRESH_MS);
 </script>
