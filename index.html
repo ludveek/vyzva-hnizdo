@@ -338,7 +338,7 @@
   .doc-d{font-size:15px;line-height:1.5}
   a.tn-cta{border:1px solid var(--teal)}
   /* mobil: žádné horizontální přetékání, zalamování tlačítek v záhlaví */
-  html,body{overflow-x:hidden;max-width:100%}
+  html,body{overflow-x:clip;max-width:100%}
   img,iframe,table{max-width:100%}
   @media (max-width:560px){
     .topnav .wrap{padding-top:12px;padding-bottom:12px;gap:10px}
@@ -355,6 +355,13 @@
   .hero-side .counter-card{width:100%}
   @media (max-width:900px){.hero-logo{width:150px;margin-top:6px}}
   @media (max-width:560px){.tn-brand img{width:38px;height:38px}.tn-brand b{font-size:19px}}
+  /* plovoucí tlačítko nahoru */
+  .to-top{position:fixed;right:18px;bottom:20px;z-index:50;width:54px;height:54px;border-radius:50%;border:0;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(34,24,18,.25);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
+  .to-top.show{opacity:1;visibility:visible;transform:none}
+  .to-top:hover{background:var(--teal-2)}
+  .to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .to-top svg{width:24px;height:24px}
+  @media (max-width:560px){.to-top{right:14px;bottom:16px;width:50px;height:50px}}
 </style>
 </head>
 <body>
@@ -720,6 +727,7 @@
   <button class="x" id="confirmClose" aria-label="Zavřít">×</button>
 </div>
 
+<button type="button" class="to-top" id="toTop" aria-label="Zpět nahoru" title="Zpět nahoru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>
 /* =================== KONFIGURACE =================== */
 const CONFIG = {
@@ -925,6 +933,17 @@ async function handleConfirm() {
 renderRoles(); loadStories();
 handleConfirm().then(done => { if (!done) loadList(); });
 setInterval(() => { if (!document.hidden) loadList(); }, CONFIG.REFRESH_MS);
+
+/* ---------- TLAČÍTKO NAHORU ---------- */
+(function () {
+  const b = document.getElementById('toTop'); if (!b) return;
+  const upd = () => b.classList.toggle('show', window.scrollY > 600);
+  window.addEventListener('scroll', upd, { passive: true }); upd();
+  b.addEventListener('click', () => {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+})();
 </script>
 </body>
 </html>
